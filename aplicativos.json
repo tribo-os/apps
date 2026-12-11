@@ -53,7 +53,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.1.0",
+      "versao": "0.1.1",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -66,10 +66,10 @@
       "permissoes": [
         "accounts.manage"
       ],
-      "tipo": "sistema",
-      "sha256": "a2b648c76cbc0427dc110c1e056b9e9cd89845100d0af9965eee48bd5742ca49",
+      "tipo": "web",
+      "sha256": "1e82d8f4a6c4afec9e155bbec9e9da798187f33bd7b94f6bb35c902974954165",
       "repositorio": "tribo-os/configuracoes",
-      "commit": "0f7c45d18aecc10d740e69fe8322297fb970978c"
+      "commit": "bab3603c10017245c895402630a04ac17ba9c8ff"
     },
     {
       "schema": 1,
@@ -191,7 +191,7 @@
       "uuid": "a20bfd74-63a0-4d7e-ae27-f99e0e46a611",
       "id": "tribo-os--a20bfd7463a04d7eae27f99e0e46a611",
       "nome": "IDE Estúdio",
-      "versao": "0.1.0",
+      "versao": "0.1.1",
       "categoria": "Desenvolvimento",
       "descricao": "desenvolvimento visual de aplicativos web para o Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -206,10 +206,10 @@
       "permissoes": [
         "workspace.write"
       ],
-      "tipo": "sistema",
-      "sha256": "2e79f52297505a6e24da9fc832fbf12c825e15cd30646b3fe7db2ba423439183",
+      "tipo": "web",
+      "sha256": "42abf9c5e46cdc2076328116e6b118bc15ed386a7bf157a7e112b06bcbe2418d",
       "repositorio": "tribo-os/studio",
-      "commit": "e19c3afc84465ce203d2691c01d78346f868d972"
+      "commit": "1ad7e423b9182dc5c18916611f3523352c2acd80"
     },
     {
       "schema": 1,
@@ -300,6 +300,27 @@
       "sha256": "64141a50c859b3b02e85142cf183bab1b2a0a2944cd157006012caa266727a87",
       "repositorio": "tribo-os/uirapuru",
       "commit": "6612d6a72e8d3e098d02d3de32cfab4722f1a505"
+    },
+    {
+      "schema": 1,
+      "uuid": "f52ad22f-99aa-4c2f-8925-fe9708d228cc",
+      "id": "tribo-os--f52ad22f99aa4c2f8925fe9708d228cc",
+      "nome": "Chat Tribo",
+      "versao": "0.1.0",
+      "categoria": "Sistema",
+      "descricao": "Conversa por texto e voz no Tribo.",
+      "licenca": "BSD-2-Clause",
+      "entrada": "index.html",
+      "modulo": null,
+      "servicos": [
+        "chat.tribo"
+      ],
+      "dependencias": [],
+      "permissoes": [],
+      "tipo": "web",
+      "sha256": "3c2ffaafa8603715ea742f7eb5a6cf5cd120742007ad95484be77ad3d47acf23",
+      "repositorio": "tribo-os/chat-tribo",
+      "commit": "dd033c04d24fbc95b43e42bc82c314b8d442ccea"
     }
   ]
 }
