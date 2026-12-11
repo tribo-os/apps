@@ -6,7 +6,7 @@
       "uuid": "26ae2bf2-3b62-4141-ad2f-3f7a54d108c6",
       "id": "tribo-os--26ae2bf23b624141ad2f3f7a54d108c6",
       "nome": "Beethoven",
-      "versao": "0.1.2",
+      "versao": "0.2.0",
       "categoria": "Multimídia",
       "descricao": "biblioteca musical, playlists e reprodução de áudio.",
       "licenca": "BSD-2-Clause",
@@ -23,9 +23,9 @@
         "playlists.write"
       ],
       "tipo": "web",
-      "sha256": "80f1a159ec8d171bd99b80fa32037612595a15c2a38c24ef4d9b40b774a03463",
+      "sha256": "4e7fc8cf81e89c40fbdf53238afd0e89929c4953e9331d68a537cccd8f59607a",
       "repositorio": "tribo-os/beethoven",
-      "commit": "5adb7f5e5ee0dd09df749bcb23d892971994d590"
+      "commit": "6a2f20e59ae92886ffebce5bdc83434eefa5503f"
     },
     {
       "schema": 1,
@@ -166,7 +166,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.1",
+      "versao": "0.1.2",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -182,9 +182,9 @@
         "workspace.write"
       ],
       "tipo": "web",
-      "sha256": "7a5159c0eb85c2063633826fe0ee39d2e53c4b8197b42b2e21e4a7bbfd41741f",
+      "sha256": "7e34c7ecbb50883ac5d4999d0325245b4f705935fc508a8d7937ddb545b31259",
       "repositorio": "tribo-os/saci",
-      "commit": "49bfe4d16599ba689e204d53e595bd29863c6470"
+      "commit": "f47671bddd34d8ab73af1b83a878d32f9d130b86"
     },
     {
       "schema": 1,
