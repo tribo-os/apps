@@ -143,7 +143,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.4",
+      "versao": "0.1.5",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -157,16 +157,16 @@
         "packages.manage"
       ],
       "tipo": "sistema",
-      "sha256": "187f5e1cf09900abc07944cff28e7f3c3989820d706681e16580800722429351",
+      "sha256": "3575a73ffbf1814660cb2e7ee74c60320224e78ed4b2e9849d646999b8939746",
       "repositorio": "tribo-os/loja",
-      "commit": "61c518549fd88a3cdaad6dfdf71fbd3a5dfe73ab"
+      "commit": "24394aedbf05ac5bc2697c8be6338dfdea7610e9"
     },
     {
       "schema": 1,
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.11",
+      "versao": "0.1.12",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -182,16 +182,16 @@
         "workspace.write"
       ],
       "tipo": "web",
-      "sha256": "09ffe05afe4b358314a83963f242665f26e394fa67a4329eaf40426b0654811f",
+      "sha256": "4d763ff411ac088950d46de8630b6e38f00d11f4702ec26602c70bdddc250c1f",
       "repositorio": "tribo-os/saci",
-      "commit": "c106e42a700aa6598dd093930193a15fc125c1be"
+      "commit": "fabefd7f1f01115fb88df0b3c3dcbdea7070d945"
     },
     {
       "schema": 1,
       "uuid": "a20bfd74-63a0-4d7e-ae27-f99e0e46a611",
       "id": "tribo-os--a20bfd7463a04d7eae27f99e0e46a611",
       "nome": "IDE Estúdio",
-      "versao": "0.1.1",
+      "versao": "0.1.2",
       "categoria": "Desenvolvimento",
       "descricao": "desenvolvimento visual de aplicativos web para o Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -207,9 +207,9 @@
         "workspace.write"
       ],
       "tipo": "web",
-      "sha256": "42abf9c5e46cdc2076328116e6b118bc15ed386a7bf157a7e112b06bcbe2418d",
+      "sha256": "6b992d53ef61817dc0876807ffac5bbc20aef5d54d3cb4aee36d65a8a0f0b97f",
       "repositorio": "tribo-os/studio",
-      "commit": "1ad7e423b9182dc5c18916611f3523352c2acd80"
+      "commit": "0c6ba55512ec2bdd3bd3f345bb4a530e225498fa"
     },
     {
       "schema": 1,
@@ -327,7 +327,7 @@
       "uuid": "877cc0fd-fc5d-4d38-8c3e-41a5c4103e09",
       "id": "tribo-os--877cc0fdfc5d4d388c3e41a5c4103e09",
       "nome": "Editor de Texto",
-      "versao": "0.1.1",
+      "versao": "0.1.2",
       "categoria": "Produtividade",
       "descricao": "Crie, edite e reabra documentos de texto no Workspace.",
       "licenca": "BSD-2-Clause",
@@ -343,9 +343,9 @@
         "documents.write"
       ],
       "tipo": "web",
-      "sha256": "cbedae477f20c5f64cc08f2ea843f67aa6e9c0443d3a16626b89920155bb44d2",
+      "sha256": "d508f460192750d38afc6dba42a64174472577979663c6ab7fc8623f608e30f0",
       "repositorio": "tribo-os/editor-de-texto",
-      "commit": "5b5f603a633c15f553e78aa9f400298be38124f4"
+      "commit": "16ca25896e6b18a30251d8363f1a52f62c7777ee"
     }
   ]
 }
