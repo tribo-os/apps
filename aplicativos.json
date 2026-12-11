@@ -6,7 +6,7 @@
       "uuid": "26ae2bf2-3b62-4141-ad2f-3f7a54d108c6",
       "id": "tribo-os--26ae2bf23b624141ad2f3f7a54d108c6",
       "nome": "Beethoven",
-      "versao": "0.1.1",
+      "versao": "0.1.2",
       "categoria": "Multimídia",
       "descricao": "biblioteca musical, playlists e reprodução de áudio.",
       "licenca": "BSD-2-Clause",
@@ -23,9 +23,9 @@
         "playlists.write"
       ],
       "tipo": "web",
-      "sha256": "8c6778648c1457be4d250fd95fa398680addb5c6f9b785ed5a3a445be206231f",
+      "sha256": "80f1a159ec8d171bd99b80fa32037612595a15c2a38c24ef4d9b40b774a03463",
       "repositorio": "tribo-os/beethoven",
-      "commit": "942b9988af6439fcb22d94d23186e6de9c4c3d54"
+      "commit": "5adb7f5e5ee0dd09df749bcb23d892971994d590"
     },
     {
       "schema": 1,
@@ -76,7 +76,7 @@
       "uuid": "2dcf40fc-e359-4620-abee-5b001143aa4a",
       "id": "tribo-os--2dcf40fce3594620abee5b001143aa4a",
       "nome": "Discos",
-      "versao": "0.9.1-test",
+      "versao": "0.9.2-test",
       "categoria": "Sistema",
       "descricao": "gerenciamento de armazenamento, partições e análise de espaço.",
       "licenca": "BSD-2-Clause",
@@ -92,9 +92,9 @@
         "storage.inspect"
       ],
       "tipo": "web",
-      "sha256": "593fd1c5a7328bd29587e364f03b263d62b07f860e087b6e31fa5e931c4d7b0a",
+      "sha256": "52b9d552e09d1980eb7ca2a9050bca6d97ea1e1da5748a96c3908cc5a11f3c24",
       "repositorio": "tribo-os/discos",
-      "commit": "bbb460446c278b8fbd98068d8f597d5c9a37a2ec"
+      "commit": "623f82e1e728e201beca7d4621d99a06c507dfdf"
     },
     {
       "schema": 1,
@@ -166,7 +166,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.0",
+      "versao": "0.1.1",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -182,9 +182,9 @@
         "workspace.write"
       ],
       "tipo": "web",
-      "sha256": "fe002c61159733677abff3856394480516bb84dabc5d269cdba72d6bf3b7b8ff",
+      "sha256": "7a5159c0eb85c2063633826fe0ee39d2e53c4b8197b42b2e21e4a7bbfd41741f",
       "repositorio": "tribo-os/saci",
-      "commit": "df301561dd59a7bf305ba625075a287a479d206d"
+      "commit": "49bfe4d16599ba689e204d53e595bd29863c6470"
     },
     {
       "schema": 1,
@@ -216,7 +216,7 @@
       "uuid": "aed0a3d6-024a-4f99-afed-716f3a34a443",
       "id": "tribo-os--aed0a3d6024a4f99afed716f3a34a443",
       "nome": "Suporte",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "categoria": "Sistema",
       "descricao": "diagnóstico e assistência para o Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -232,9 +232,9 @@
         "system.info"
       ],
       "tipo": "web",
-      "sha256": "766089414ee97c521469079cb72bad414bab0d3c9bade9d895bcbc012ecbd16c",
+      "sha256": "1b400ee9f53fc92819ecd83d2698ce50cac87b515f0f16684d6365abbc0385e6",
       "repositorio": "tribo-os/suporte",
-      "commit": "9be9483c86242993a05fa80529f2e1c902cabbfd"
+      "commit": "b16dff5306d620c06698da96d1023f5654f8f7eb"
     },
     {
       "schema": 1,
