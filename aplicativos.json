@@ -143,7 +143,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.3",
+      "versao": "0.1.4",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -157,9 +157,9 @@
         "packages.manage"
       ],
       "tipo": "sistema",
-      "sha256": "c6a1a533a7f9f57a488fdd80053c6abf0b1433200439e4e3f8f35602f52936b8",
+      "sha256": "187f5e1cf09900abc07944cff28e7f3c3989820d706681e16580800722429351",
       "repositorio": "tribo-os/loja",
-      "commit": "c1a7e5ff9e098a3aa0893cf998a52534949b1008"
+      "commit": "61c518549fd88a3cdaad6dfdf71fbd3a5dfe73ab"
     },
     {
       "schema": 1,
@@ -321,6 +321,31 @@
       "sha256": "3c2ffaafa8603715ea742f7eb5a6cf5cd120742007ad95484be77ad3d47acf23",
       "repositorio": "tribo-os/chat-tribo",
       "commit": "dd033c04d24fbc95b43e42bc82c314b8d442ccea"
+    },
+    {
+      "schema": 1,
+      "uuid": "877cc0fd-fc5d-4d38-8c3e-41a5c4103e09",
+      "id": "tribo-os--877cc0fdfc5d4d388c3e41a5c4103e09",
+      "nome": "Editor de Texto",
+      "versao": "0.1.0",
+      "categoria": "Produtividade",
+      "descricao": "Crie, edite e reabra documentos de texto no Workspace.",
+      "licenca": "BSD-2-Clause",
+      "entrada": "index.html",
+      "modulo": null,
+      "servicos": [
+        "text.editor"
+      ],
+      "dependencias": [
+        "workspace.files"
+      ],
+      "permissoes": [
+        "documents.write"
+      ],
+      "tipo": "web",
+      "sha256": "bd20c6955ec306a491a954e25f4cda1de447ea0d7dda633aea1a51dde5faaa1e",
+      "repositorio": "tribo-os/editor-de-texto",
+      "commit": "f0d55d1fe9983f367d062ebd8ca11486a5c861cc"
     }
   ]
 }
