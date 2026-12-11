@@ -6,7 +6,7 @@
       "uuid": "26ae2bf2-3b62-4141-ad2f-3f7a54d108c6",
       "id": "tribo-os--26ae2bf23b624141ad2f3f7a54d108c6",
       "nome": "Beethoven",
-      "versao": "0.7.1",
+      "versao": "0.7.2",
       "categoria": "Multimídia",
       "descricao": "biblioteca musical, playlists e reprodução de áudio.",
       "licenca": "BSD-2-Clause",
@@ -23,9 +23,9 @@
         "playlists.write"
       ],
       "tipo": "web",
-      "sha256": "7876812f7174b3c4c05627b2a13d5f01026fa0c66af1256620f478dd08f8a10f",
+      "sha256": "b8ab3eeb7d048d8c898d2a0f5bc1bd59939b16a16550e609d3b25d109aee0a01",
       "repositorio": "tribo-os/beethoven",
-      "commit": "c2c1aa6ad55aa415cb0b825519cda77bbfed7fcb"
+      "commit": "e90d806a9285c7e6496b1b104d76de421f1e1bea"
     },
     {
       "schema": 1,
