@@ -321,31 +321,6 @@
       "sha256": "3c2ffaafa8603715ea742f7eb5a6cf5cd120742007ad95484be77ad3d47acf23",
       "repositorio": "tribo-os/chat-tribo",
       "commit": "dd033c04d24fbc95b43e42bc82c314b8d442ccea"
-    },
-    {
-      "schema": 1,
-      "uuid": "877cc0fd-fc5d-4d38-8c3e-41a5c4103e09",
-      "id": "tribo-os--877cc0fdfc5d4d388c3e41a5c4103e09",
-      "nome": "Editor de Texto",
-      "versao": "0.1.4",
-      "categoria": "Produtividade",
-      "descricao": "Crie, edite e reabra documentos de texto no Workspace.",
-      "licenca": "BSD-2-Clause",
-      "entrada": "index.html",
-      "modulo": "servidor.editor:router",
-      "servicos": [
-        "text.editor"
-      ],
-      "dependencias": [
-        "workspace.files"
-      ],
-      "permissoes": [
-        "documents.write"
-      ],
-      "tipo": "web",
-      "sha256": "c365a10822f4523e392a46f31f6f22483c7e7f5a6ca3a27057359f23e774cc59",
-      "repositorio": "tribo-os/editor-de-texto",
-      "commit": "9877d89f5f90383b209d47a9039bee27126a1100"
     }
   ]
 }
