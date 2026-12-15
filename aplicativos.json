@@ -6,7 +6,7 @@
       "uuid": "26ae2bf2-3b62-4141-ad2f-3f7a54d108c6",
       "id": "tribo-os--26ae2bf23b624141ad2f3f7a54d108c6",
       "nome": "Beethoven",
-      "versao": "0.8.5",
+      "versao": "0.8.6",
       "categoria": "Multimídia",
       "descricao": "biblioteca musical, playlists e reprodução de áudio.",
       "licenca": "BSD-2-Clause",
@@ -23,9 +23,9 @@
         "playlists.write"
       ],
       "tipo": "web",
-      "sha256": "314803d3a7789400b6455fe1ff42896326e0f6debd87eb1ccedc4f52121f665f",
+      "sha256": "0c8e8b35081220956c1d6ca15ab980c819fc12991280f245a851f20ab97cbf5f",
       "repositorio": "tribo-os/beethoven",
-      "commit": "5e410343cd4f3fcdcfd4035e4d6276a5d95d331a"
+      "commit": "a2e3ce4cffdeb6e135c45cc29b736d9eeb3c6a1e"
     },
     {
       "schema": 1,
@@ -53,7 +53,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.1.6",
+      "versao": "0.1.7",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -67,9 +67,9 @@
         "accounts.manage"
       ],
       "tipo": "web",
-      "sha256": "6ebee5359a7e2778ac801ac09919bec6e57d655dd163fb00dc9b7c66f5d14386",
+      "sha256": "e1ac982dc85030e2216c1ff67a22bce437dbf176cea017eb4e7eb4eb29f4da81",
       "repositorio": "tribo-os/configuracoes",
-      "commit": "178299378c61689b0225735d886cdcdccc828369"
+      "commit": "2bbd1e2e3d279750df654658897cadda49e8d19f"
     },
     {
       "schema": 1,
