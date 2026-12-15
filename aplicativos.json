@@ -324,7 +324,7 @@
     },
     {
       "nome": "Logs",
-      "versao": "0.1.0",
+      "versao": "0.1.1",
       "categoria": "Desenvolvimento",
       "descricao": "Acompanhe o console, Firefox, FastAPI e módulos do Tribo em tempo real.",
       "licenca": "BSD-2-Clause",
@@ -341,9 +341,9 @@
         "logs.read"
       ],
       "tipo": "web",
-      "sha256": "6c13985c7b35ff89efed004eded38e4211b8a11943c5475a3f484ce48ac990b5",
+      "sha256": "20daaf15d786a67a0279d2fd47e6a96e20fcbf5f5949e3616fa866d129de5081",
       "repositorio": "tribo-os/logs",
-      "commit": "f0aceef7f48ea2ab06ea5479540f49f3e4ce28d6"
+      "commit": "0d88805fdffbf68878dcb2f659694af1822d9a5c"
     }
   ]
 }
