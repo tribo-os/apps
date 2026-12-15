@@ -53,7 +53,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.1.5",
+      "versao": "0.1.6",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -67,9 +67,9 @@
         "accounts.manage"
       ],
       "tipo": "web",
-      "sha256": "f5b90214db29c86855b18a376066a4156e7e9cb0ad9d9a52588b79c5815a90f7",
+      "sha256": "6ebee5359a7e2778ac801ac09919bec6e57d655dd163fb00dc9b7c66f5d14386",
       "repositorio": "tribo-os/configuracoes",
-      "commit": "bb1d4a4850c2b699f21b16153939cea5fa2e1fb6"
+      "commit": "178299378c61689b0225735d886cdcdccc828369"
     },
     {
       "schema": 1,
@@ -321,6 +321,29 @@
       "sha256": "3c2ffaafa8603715ea742f7eb5a6cf5cd120742007ad95484be77ad3d47acf23",
       "repositorio": "tribo-os/chat-tribo",
       "commit": "dd033c04d24fbc95b43e42bc82c314b8d442ccea"
+    },
+    {
+      "nome": "Logs",
+      "versao": "0.1.0",
+      "categoria": "Desenvolvimento",
+      "descricao": "Acompanhe o console, Firefox, FastAPI e módulos do Tribo em tempo real.",
+      "licenca": "BSD-2-Clause",
+      "schema": 1,
+      "uuid": "95a37114-e4a6-40cb-86b1-8c6c4b0c9aac",
+      "id": "tribo-os--95a37114e4a640cb86b18c6c4b0c9aac",
+      "entrada": "index.html",
+      "modulo": null,
+      "servicos": [
+        "development.logs"
+      ],
+      "dependencias": [],
+      "permissoes": [
+        "logs.read"
+      ],
+      "tipo": "web",
+      "sha256": "6c13985c7b35ff89efed004eded38e4211b8a11943c5475a3f484ce48ac990b5",
+      "repositorio": "tribo-os/logs",
+      "commit": "f0aceef7f48ea2ab06ea5479540f49f3e4ce28d6"
     }
   ]
 }
