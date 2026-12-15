@@ -53,7 +53,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.1.2",
+      "versao": "0.1.3",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -67,9 +67,9 @@
         "accounts.manage"
       ],
       "tipo": "web",
-      "sha256": "68347ce020b350a800a5810c0aedcf63504513810d5c1b4360494798e4567fad",
+      "sha256": "cb8f8bd5a071ebba4ef33419429a8177553d64c2390665956dcf013691ff90fd",
       "repositorio": "tribo-os/configuracoes",
-      "commit": "188f3e0b5b3f19075ad0fcf1d27fe27f9476925c"
+      "commit": "e4299940f247e2f30e34e48c7d4f72fbaeacdee8"
     },
     {
       "schema": 1,
