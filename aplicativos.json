@@ -6,7 +6,7 @@
       "uuid": "26ae2bf2-3b62-4141-ad2f-3f7a54d108c6",
       "id": "tribo-os--26ae2bf23b624141ad2f3f7a54d108c6",
       "nome": "Beethoven",
-      "versao": "0.8.6",
+      "versao": "0.8.7",
       "categoria": "Multimídia",
       "descricao": "biblioteca musical, playlists e reprodução de áudio.",
       "licenca": "BSD-2-Clause",
@@ -23,16 +23,24 @@
         "playlists.write"
       ],
       "tipo": "web",
-      "sha256": "0c8e8b35081220956c1d6ca15ab980c819fc12991280f245a851f20ab97cbf5f",
+      "sha256": "80376c25179d4da3c5f568c4a8b7d166df6f5eb722183e76bab7a60fcc89e100",
       "repositorio": "tribo-os/beethoven",
-      "commit": "a2e3ce4cffdeb6e135c45cc29b736d9eeb3c6a1e"
+      "commit": "5286a5606b9ef246134c40ed4b2876a8afedd022",
+      "mimeTypes": [
+        "audio/mpeg",
+        "audio/flac",
+        "audio/ogg",
+        "audio/aac",
+        "audio/wav",
+        "audio/mp4"
+      ]
     },
     {
       "schema": 1,
       "uuid": "a72ba797-4f81-462b-8d34-e50cecdf6cc5",
       "id": "tribo-os--a72ba7974f81462b8d34e50cecdf6cc5",
       "nome": "Boitatá",
-      "versao": "0.1.0",
+      "versao": "0.1.1",
       "categoria": "Multimídia",
       "descricao": "reprodutor de vídeo do Tribo OS. Prévia experimental com recursos de demonstração.",
       "licenca": "BSD-2-Clause",
@@ -44,16 +52,21 @@
       "dependencias": [],
       "permissoes": [],
       "tipo": "web",
-      "sha256": "965a4cd331aaa920dbde33c4ecccf5e88c9604091963c4663b36b26e050ee51c",
+      "sha256": "c95438fddbabbf451b07c0ebadb2b2bad353ec1ec0ccfaf390eb2a88a66171c4",
       "repositorio": "tribo-os/boitata",
-      "commit": "357767df624ff7bb62e1458169bcf661b7d6b12b"
+      "commit": "8bbed2b5369b7f1de3a12809f5c9762ad4b88638",
+      "mimeTypes": [
+        "video/mp4",
+        "video/webm",
+        "video/ogg"
+      ]
     },
     {
       "schema": 1,
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.1.15",
+      "versao": "0.1.16",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -67,9 +80,9 @@
         "accounts.manage"
       ],
       "tipo": "web",
-      "sha256": "111ad4a4469e4146533072dbcb20faae7dcfa9a894e9b7c2bcf5cf929b3a8c25",
+      "sha256": "105bec873ab339957b1c0ace481d4296238aef87002bcc01efc8495b817b24e1",
       "repositorio": "tribo-os/configuracoes",
-      "commit": "9015cfe2b431a6978cc010e91904fa48ec3c40ec"
+      "commit": "582960273a7914680564162cfb598e9ed838957c"
     },
     {
       "schema": 1,
@@ -143,7 +156,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.6",
+      "versao": "0.1.7",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -157,16 +170,16 @@
         "packages.manage"
       ],
       "tipo": "sistema",
-      "sha256": "ff36e21fc7e2107fd4de9ead7d06ee8bd23dc7eadb481e48e4eb50b450fd18d0",
+      "sha256": "5be27a804f883a3bd8a24b70797207a058d78a03031fae29cf5259efbc1ab74b",
       "repositorio": "tribo-os/loja",
-      "commit": "26908d4fda6f114805dcabade2214e832ada2d67"
+      "commit": "3382a054ba3a2f05893c5d703bd5102b38ecb3cd"
     },
     {
       "schema": 1,
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.14",
+      "versao": "0.1.15",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -182,9 +195,9 @@
         "workspace.write"
       ],
       "tipo": "web",
-      "sha256": "434004033502cf1dab9bc5b642497689c04a28896ca4cb8bd215336c76a35621",
+      "sha256": "121fc111a7ef71e55b8d4d7f357275b6ed141b2671ad3ecdd56d654c59428901",
       "repositorio": "tribo-os/saci",
-      "commit": "e6fe7c21753990e9ac2114635c863418be3de3f8"
+      "commit": "fae7d214ce16c28e4bc511a05c215cf986138dd9"
     },
     {
       "schema": 1,
