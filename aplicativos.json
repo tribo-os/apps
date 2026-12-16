@@ -66,7 +66,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.3.1",
+      "versao": "0.3.2",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -80,9 +80,9 @@
         "accounts.manage"
       ],
       "tipo": "web",
-      "sha256": "ffbb9b8231d0b65d09349335a1a04ffb35b1c5402dd50aa1c0d0c390ddb070fd",
+      "sha256": "b08c07a99d0c81902bfd238cb7d39ce6ac2d1328c4724cc694b02ac1d326a183",
       "repositorio": "tribo-os/configuracoes",
-      "commit": "8b49d3a09fe92cbd33895317ce9f80555f91ddcc"
+      "commit": "354b40bd05fc186a5bcbbbb1438e9fc4b516a63c"
     },
     {
       "schema": 1,
@@ -414,6 +414,26 @@
       "commit": "e35bc2f8aad11d8524284331bbe7e5a2bc36e445",
       "sha256": "af4c33078887005c64af291418cca03d52b7ac20eff09c40c2c85fa08b6f4452",
       "icone": "icon.svg"
+    },
+    {
+      "repositorio": "tribo-os/pausa",
+      "schema": 1,
+      "uuid": "41abbdce-7d3d-4199-8fb2-0832fb757ef0",
+      "id": "tribo-os--41abbdce7d3d41998fb20832fb757ef0",
+      "nome": "Pausa",
+      "versao": "0.1.0",
+      "categoria": "Sistema",
+      "descricao": "Cidade das marés · paisagem animada offline para os intervalos de trabalho. Configure em Energia.",
+      "licenca": "BSD-2-Clause",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "tipo": "web",
+      "commit": "8fbc91ddfb0ae82e7d2e0c33f5e3a5e2caa3a0e6",
+      "sha256": "811399220f7da78aeaa7c00a5c09d9c73bb0608002047f2fd7504b41037b3dc2"
     }
   ]
 }
