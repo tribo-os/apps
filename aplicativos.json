@@ -80,9 +80,9 @@
         "accounts.manage"
       ],
       "tipo": "web",
-      "sha256": "7dcc84c6a55272631d9ef6a2b17a56ddb43131389b04d63d034802ac5362c0f3",
+      "sha256": "4aed42615cee5502f68a52caaef1bbe6b7257ec5f4693e46377f545afe8d45ba",
       "repositorio": "tribo-os/configuracoes",
-      "commit": "4e3966090a213d33feaee889f8cc80861d03015a"
+      "commit": "ed997d3332a6839937980bd012a2fd5528c0fdcb"
     },
     {
       "schema": 1,
