@@ -363,7 +363,7 @@
       "uuid": "745f5733-23af-47c3-b08c-627032592b34",
       "id": "tribo-os--745f573323af47c3b08c627032592b34",
       "nome": "Texto",
-      "versao": "0.3.0",
+      "versao": "0.3.1",
       "categoria": "Produtividade",
       "descricao": "Documentos com SilverBullet, etiquetas do Saci, notas vinculadas e grafos. Textos e CSV com Monaco.",
       "licenca": "BSD-2-Clause",
@@ -385,9 +385,9 @@
         "text/markdown",
         "text/csv"
       ],
-      "sha256": "5cd1970a63ba585b8e224726f9064740a49c19ebf86234397a34558c6af103a9",
+      "sha256": "3346c609f2643cef51552490cd07a56a291983614444ae9abf2b19c6722ae1f6",
       "repositorio": "tribo-os/texto",
-      "commit": "00cae0b29a18cc41fba57c8de35d3b92380ead7f",
+      "commit": "eb6ca78db5a9f8234cdbc2a5b5ccb12b031ecaf2",
       "icone": "icon.svg"
     },
     {
