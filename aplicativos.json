@@ -388,6 +388,30 @@
       "sha256": "de053dfc826af1bccae367fb2f56bca9ffa7c2cc5b9098e02b79c98fa6f62afe",
       "repositorio": "tribo-os/texto",
       "commit": "c1e23d3d04ba211775f22de28ccf85cb05520097"
+    },
+    {
+      "nome": "Code",
+      "versao": "0.1.0",
+      "categoria": "Desenvolvimento",
+      "descricao": "Editor web de projetos do Tribo com code-server, integrado ao tema do desktop. Requer o serviço local code-server preparado no FreeBSD.",
+      "licenca": "BSD-2-Clause",
+      "schema": 1,
+      "uuid": "d433d4a0-86a6-484d-a28c-165dc90c0586",
+      "id": "tribo-os--d433d4a086a6484da28c165dc90c0586",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [
+        "development.code"
+      ],
+      "dependencias": [],
+      "permissoes": [
+        "workspace.read",
+        "workspace.write"
+      ],
+      "repositorio": "tribo-os/code",
+      "commit": "0327f0b61ae9d807d90aa9a13eb082b11f35478f",
+      "sha256": "a6c590630b654692ff1c63736b5ac30fd339c7699ebe1fd3c9bfabdc4894d2eb"
     }
   ]
 }
