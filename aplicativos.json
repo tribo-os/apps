@@ -156,7 +156,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.8",
+      "versao": "0.1.9",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -170,9 +170,9 @@
         "packages.manage"
       ],
       "tipo": "sistema",
-      "sha256": "808d9fd981d05cf8593b19f67c3d71bb50720f322072198bdd5bec8eb1be2594",
+      "sha256": "51eb6ce29fa295e1ce88b7c2d20085259a0a4683906fba90bd4ba098380fb0be",
       "repositorio": "tribo-os/loja",
-      "commit": "e171863074a2258a4423d11cf93e474d51be8c30"
+      "commit": "d9e7707a991314112c1cffc8246d3d1c9ce53247"
     },
     {
       "schema": 1,
