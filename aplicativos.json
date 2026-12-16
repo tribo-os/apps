@@ -156,7 +156,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.7",
+      "versao": "0.1.8",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -170,9 +170,9 @@
         "packages.manage"
       ],
       "tipo": "sistema",
-      "sha256": "5be27a804f883a3bd8a24b70797207a058d78a03031fae29cf5259efbc1ab74b",
+      "sha256": "808d9fd981d05cf8593b19f67c3d71bb50720f322072198bdd5bec8eb1be2594",
       "repositorio": "tribo-os/loja",
-      "commit": "3382a054ba3a2f05893c5d703bd5102b38ecb3cd"
+      "commit": "e171863074a2258a4423d11cf93e474d51be8c30"
     },
     {
       "schema": 1,
@@ -357,6 +357,37 @@
       "sha256": "20daaf15d786a67a0279d2fd47e6a96e20fcbf5f5949e3616fa866d129de5081",
       "repositorio": "tribo-os/logs",
       "commit": "0d88805fdffbf68878dcb2f659694af1822d9a5c"
+    },
+    {
+      "schema": 1,
+      "uuid": "745f5733-23af-47c3-b08c-627032592b34",
+      "id": "tribo-os--745f573323af47c3b08c627032592b34",
+      "nome": "Texto",
+      "versao": "0.1.0",
+      "categoria": "Produtividade",
+      "descricao": "Leia e edite documentos de texto e Markdown do Workspace com o Monaco offline.",
+      "licenca": "BSD-2-Clause",
+      "entrada": "index.html",
+      "modulo": null,
+      "servicos": [
+        "text.editor"
+      ],
+      "dependencias": [
+        "workspace.files"
+      ],
+      "permissoes": [
+        "workspace.read",
+        "workspace.write"
+      ],
+      "tipo": "web",
+      "mimeTypes": [
+        "text/plain",
+        "text/markdown",
+        "text/csv"
+      ],
+      "sha256": "de053dfc826af1bccae367fb2f56bca9ffa7c2cc5b9098e02b79c98fa6f62afe",
+      "repositorio": "tribo-os/texto",
+      "commit": "c1e23d3d04ba211775f22de28ccf85cb05520097"
     }
   ]
 }
