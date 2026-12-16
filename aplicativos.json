@@ -363,7 +363,7 @@
       "uuid": "745f5733-23af-47c3-b08c-627032592b34",
       "id": "tribo-os--745f573323af47c3b08c627032592b34",
       "nome": "Texto",
-      "versao": "0.2.0",
+      "versao": "0.2.1",
       "categoria": "Produtividade",
       "descricao": "Caderno Markdown com SilverBullet, árvore de arquivos, referências e grafos no Tribo configurado. Textos e CSV com Monaco.",
       "licenca": "BSD-2-Clause",
@@ -385,9 +385,9 @@
         "text/markdown",
         "text/csv"
       ],
-      "sha256": "6092bb422697ff385031f81606bce7820f3ff4f7e36158f5ad92a3a70be31179",
+      "sha256": "b4b92e8f8162027fe2e9cc709c8b68ceee9f53e9fbc7882c9960eddc8e4d5a0f",
       "repositorio": "tribo-os/texto",
-      "commit": "bcea2ce04bedb3d8c9589796cdf1f89b80bb52e2",
+      "commit": "121984c9965dbc766947c1ba5e69ba545049d369",
       "icone": "icon.svg"
     },
     {
