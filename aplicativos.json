@@ -650,6 +650,30 @@
       "repositorio": "tribo-os/tribo-pascal",
       "commit": "a52d96280c3efaa6e294a7ce77e0c2ddb033cf1b",
       "sha256": "9419a5fa1fa87434d5b4c16d228d022c2ef273a28f86187b33927b189be957af"
+    },
+    {
+      "nome": "Tribo GridCraft",
+      "versao": "0.20.0",
+      "categoria": "Produtividade",
+      "descricao": "Planilhas e análise de dados em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "2c2164eb-72ac-5a1e-9cea-e9b9d2adafa8",
+      "id": "tribo-os--2c2164eb72ac5a1e9ceae9b9d2adafa8",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "text/csv",
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "repositorio": "tribo-os/tribo-gridcraft",
+      "commit": "d4279e53640b0b4c4134ae9f8f2967ad2ad59956",
+      "sha256": "c9185755eaf40577074bc62686df3b8d8d0f20f817735095e48bdf8e60d29d18"
     }
   ]
 }
