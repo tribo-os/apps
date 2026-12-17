@@ -557,6 +557,29 @@
       "repositorio": "tribo-os/tribo-lightcraft",
       "commit": "f2429eca8d35ebbae9694bacebc570427b0c2cd0",
       "sha256": "e06281625d853d9ab31ce963b7ec3427b86a1ac25c406c0294b8d811a94cfb93"
+    },
+    {
+      "nome": "Tribo FigCraft",
+      "versao": "0.21.0",
+      "categoria": "Criação",
+      "descricao": "Design de interfaces e prototipagem em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "200edb55-37ee-5de9-a866-c91e5d0ce9e3",
+      "id": "tribo-os--200edb5537ee5de9a866c91e5d0ce9e3",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/svg+xml"
+      ],
+      "repositorio": "tribo-os/tribo-figcraft",
+      "commit": "388b964203c19b1b99768990bc777eb6b1358938",
+      "sha256": "fd55831da27480304e7ea3325e872b5ce5388432f905451124267399d26fe239"
     }
   ]
 }
