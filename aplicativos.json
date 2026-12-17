@@ -509,6 +509,31 @@
       "repositorio": "tribo-os/tribo-photocraft",
       "commit": "163e83028d2504af520ef173a7b941e0bf10b4c5",
       "sha256": "0be92e90da624776be3eab9eae4594b3dc724da4b1049c2ad06373ee64c36a8e"
+    },
+    {
+      "nome": "Tribo LightCraft",
+      "versao": "0.23.0",
+      "categoria": "Criação",
+      "descricao": "Biblioteca fotográfica e revelação RAW em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "cb74e8e7-57ce-5207-90c1-85c1113b1e4e",
+      "id": "tribo-os--cb74e8e757ce520790c185c1113b1e4e",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/jpeg",
+        "image/png",
+        "image/tiff"
+      ],
+      "repositorio": "tribo-os/tribo-lightcraft",
+      "commit": "2f73f3ceb28854b80ca7bd5e84f1bd4c6b291fb5",
+      "sha256": "91b54d01a816f66f1cb65e2c564f064968db38aab54b2d5c2f437cb750403e59"
     }
   ]
 }
