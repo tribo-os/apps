@@ -815,6 +815,27 @@
       "repositorio": "tribo-os/tribo-podman",
       "commit": "37714b1395ff10cdd5aeeda3bc1780d7948fd2d0",
       "sha256": "1fa47351eb599354a24dc3a344daed9876e869b67efddceb166cf0952dfa9616"
+    },
+    {
+      "nome": "Tribo DB (DbGate)",
+      "versao": "1.0.0",
+      "categoria": "Desenvolvimento",
+      "descricao": "Alternativa web ao DBeaver baseada em DbGate (PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, Redis) rodando sobre Node 22 local.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "326e789f-892c-57b3-b0c7-c1ce5027fc18",
+      "id": "tribo-os--326e789f892c57b3b0c7c1ce5027fc18",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [],
+      "repositorio": "tribo-os/tribo-dbgate",
+      "commit": "e1a6230a8507b1e58762ae271e74922b473d86fd",
+      "sha256": "97dc4af51757255b5bd49a7dc566a8b1f9ba84b4bc4b831c7ef317405e49cb97"
     }
   ]
 }
