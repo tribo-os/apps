@@ -459,6 +459,32 @@
       "repositorio": "tribo-os/tribo-inkscape",
       "commit": "7dcc8b15aa8351a9cd4c729ea366a2eddf5dd814",
       "sha256": "f26de7fd708c9a0811d48269ef900af47ba1404bff0ba6baac7b3652fc14e3fd"
+    },
+    {
+      "nome": "Tribo VectorCraft",
+      "versao": "0.25.3",
+      "categoria": "Criação",
+      "descricao": "Ilustração vetorial profissional em WebAssembly (Canvas), integrada ao Workspace e Pastas Remotas do Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "18aabb53-9b13-5fba-8ef2-66e25a82319c",
+      "id": "tribo-os--18aabb539b135fba8ef266e25a82319c",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [
+        "vector.editor"
+      ],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/svg+xml",
+        "application/pdf"
+      ],
+      "repositorio": "tribo-os/tribo-vectorcraft",
+      "commit": "984caefe09d87da691c69ad2c4fed1e0b30438df",
+      "sha256": "d52caeeec8f65a75226d980919e8ee32e7d4260ca74a0795f884db7c778316a2"
     }
   ]
 }
