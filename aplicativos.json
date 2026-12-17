@@ -607,7 +607,7 @@
     {
       "nome": "Tribo WordCraft",
       "versao": "0.21.0",
-      "categoria": "Produtividade",
+      "categoria": "Office",
       "descricao": "Processador de textos e documentos em WebAssembly (Canvas), integrado ao Saci.",
       "licenca": "MIT OR Apache-2.0",
       "schema": 1,
@@ -654,7 +654,7 @@
     {
       "nome": "Tribo GridCraft",
       "versao": "0.20.0",
-      "categoria": "Produtividade",
+      "categoria": "Office",
       "descricao": "Planilhas e análise de dados em WebAssembly (Canvas), integrada ao Saci.",
       "licenca": "MIT OR Apache-2.0",
       "schema": 1,
