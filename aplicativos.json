@@ -1132,6 +1132,27 @@
       "repositorio": "tribo-os/tribo-materialcraft",
       "commit": "ec13b16f478f37b3b73e4d3f4f4623d6804b0812",
       "sha256": "a3107fcbb747cd93c5b2733a95c32fe07adead36b153a5e7cf45c50d3caec047"
+    },
+    {
+      "nome": "Tribo Craft Anything",
+      "versao": "0.7.0",
+      "categoria": "Desenvolvimento",
+      "descricao": "Explore e construa softwares interativos em WebAssembly (Canvas), integrado ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "e0b1167a-0b97-548d-9526-99a6eae80dc4",
+      "id": "tribo-os--e0b1167a0b97548d952699a6eae80dc4",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [],
+      "repositorio": "tribo-os/tribo-craft-anything",
+      "commit": "335da08347b59b3b78f2b4f53c42c9bf5b5977c2",
+      "sha256": "148d84f42a25988832409726ca6d92afa282c6ac707e829f27dee8801594ee57"
     }
   ]
 }
