@@ -580,6 +580,29 @@
       "repositorio": "tribo-os/tribo-figcraft",
       "commit": "388b964203c19b1b99768990bc777eb6b1358938",
       "sha256": "fd55831da27480304e7ea3325e872b5ce5388432f905451124267399d26fe239"
+    },
+    {
+      "nome": "Tribo StencilCraft",
+      "versao": "0.1.0",
+      "categoria": "Criação",
+      "descricao": "Design de estêncil e preparação para corte em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "d00685ff-5d3f-5ec8-9a7f-5cfe07d7ed02",
+      "id": "tribo-os--d00685ff5d3f5ec89a7f5cfe07d7ed02",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/svg+xml"
+      ],
+      "repositorio": "tribo-os/tribo-stencilcraft",
+      "commit": "96df56d46c8b18a1665458a828927b9db0b42bea",
+      "sha256": "7325e7ac443a1fe8f52ad590af3ca8bcc2c57fa129ca9d56bbdd6d58fa5c70af"
     }
   ]
 }
