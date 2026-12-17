@@ -483,6 +483,32 @@
       "repositorio": "tribo-os/tribo-vectorcraft",
       "commit": "02f914c520fb4620347d8253adc7dd4ee302cf5d",
       "sha256": "8bb205931af783d06eaa9a4c082abb0a37ec10a5d9bf759a5e60c5629289a59c"
+    },
+    {
+      "nome": "Tribo PhotoCraft",
+      "versao": "0.24.6",
+      "categoria": "Criação",
+      "descricao": "Edição de imagens profissional com camadas, máscaras, tipografia e suporte real a PSD em WebAssembly (Canvas).",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "a9febdbf-c978-5f7d-a3c9-a5d7a41e9278",
+      "id": "tribo-os--a9febdbfc9785f7da3c9a5d7a41e9278",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/png",
+        "image/jpeg",
+        "image/webp",
+        "image/vnd.adobe.photoshop"
+      ],
+      "repositorio": "tribo-os/tribo-photocraft",
+      "commit": "163e83028d2504af520ef173a7b941e0bf10b4c5",
+      "sha256": "0be92e90da624776be3eab9eae4594b3dc724da4b1049c2ad06373ee64c36a8e"
     }
   ]
 }
