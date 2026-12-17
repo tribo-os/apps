@@ -603,6 +603,30 @@
       "repositorio": "tribo-os/tribo-stencilcraft",
       "commit": "96df56d46c8b18a1665458a828927b9db0b42bea",
       "sha256": "7325e7ac443a1fe8f52ad590af3ca8bcc2c57fa129ca9d56bbdd6d58fa5c70af"
+    },
+    {
+      "nome": "Tribo WordCraft",
+      "versao": "0.21.0",
+      "categoria": "Produtividade",
+      "descricao": "Processador de textos e documentos em WebAssembly (Canvas), integrado ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "83acf213-ab30-5d58-9f27-4bb980503293",
+      "id": "tribo-os--83acf213ab305d589f274bb980503293",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "text/plain"
+      ],
+      "repositorio": "tribo-os/tribo-wordcraft",
+      "commit": "b497128d36d3350807c6760076021112420a5e2f",
+      "sha256": "b9402711b2f14ebc9a4244b30745e81133d7d61429bd1bc826d5fc54e0a3a7a7"
     }
   ]
 }
