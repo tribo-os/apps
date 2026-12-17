@@ -794,6 +794,27 @@
       "repositorio": "tribo-os/tribo-drawio",
       "commit": "eea582645be3a828d29abfdd83d1996e70179d5e",
       "sha256": "7cab45c249a496546f6ed4f8c6ba4e4689d1e246b191762bf98a0d4896be2aaf"
+    },
+    {
+      "nome": "Tribo Podman",
+      "versao": "1.0.0",
+      "categoria": "Desenvolvimento",
+      "descricao": "Interface web estilo Docker Desktop para Podman (containers sem daemon): gerencie Containers, Pods, Imagens, Volumes e Logs no navegador.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "100ccf8c-7735-554c-afc1-83b921da5ac7",
+      "id": "tribo-os--100ccf8c7735554cafc183b921da5ac7",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [],
+      "repositorio": "tribo-os/tribo-podman",
+      "commit": "37714b1395ff10cdd5aeeda3bc1780d7948fd2d0",
+      "sha256": "1fa47351eb599354a24dc3a344daed9876e869b67efddceb166cf0952dfa9616"
     }
   ]
 }
