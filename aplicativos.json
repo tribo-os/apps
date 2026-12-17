@@ -434,6 +434,31 @@
       "tipo": "web",
       "commit": "8fbc91ddfb0ae82e7d2e0c33f5e3a5e2caa3a0e6",
       "sha256": "811399220f7da78aeaa7c00a5c09d9c73bb0608002047f2fd7504b41037b3dc2"
+    },
+    {
+      "nome": "Tribo Inkscape",
+      "versao": "0.1.0",
+      "categoria": "Criação",
+      "descricao": "Editor vetorial SVG offline do Tribo OS, baseado no projeto open-source SVG-Edit 7.5.0.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "c1a2b3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+      "id": "tribo-os--c1a2b3d4e5f64a7b8c9d0e1f2a3b4c5d",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [
+        "vector.editor"
+      ],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/svg+xml"
+      ],
+      "repositorio": "tribo-os/tribo-inkscape",
+      "commit": "7dcc8b15aa8351a9cd4c729ea366a2eddf5dd814",
+      "sha256": "f26de7fd708c9a0811d48269ef900af47ba1404bff0ba6baac7b3652fc14e3fd"
     }
   ]
 }
