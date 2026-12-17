@@ -627,6 +627,29 @@
       "repositorio": "tribo-os/tribo-wordcraft",
       "commit": "b497128d36d3350807c6760076021112420a5e2f",
       "sha256": "b9402711b2f14ebc9a4244b30745e81133d7d61429bd1bc826d5fc54e0a3a7a7"
+    },
+    {
+      "nome": "Tribo Pascal",
+      "versao": "1.1.6",
+      "categoria": "Criação",
+      "descricao": "Construtor 3D de casas, interiores, móveis, piscina e jardinagem/paisagismo no navegador, integrado ao Workspace do Saci.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "a48a760c-d214-51ca-93f3-c2a976439c4e",
+      "id": "tribo-os--a48a760cd21451ca93f3c2a976439c4e",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "application/json"
+      ],
+      "repositorio": "tribo-os/tribo-pascal",
+      "commit": "716631a44e375c1d9b7e83d3dab45116a65b4276",
+      "sha256": "6d882f135c5c92555fd58c514fb6693809f9c7cffefceb02bd7352be63e4ccf9"
     }
   ]
 }
