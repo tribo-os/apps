@@ -1014,6 +1014,31 @@
       "repositorio": "tribo-os/tribo-keeweb",
       "commit": "12cc428df6c821307aa6df4d04bf78d1e3f7d205",
       "sha256": "b5dc26d8ac886630c35adcb071d627255eb98dd697ddd0282963ef6048131146"
+    },
+    {
+      "nome": "Tribo SoundCraft",
+      "versao": "0.21.0",
+      "categoria": "Mídia",
+      "descricao": "Gravação e edição de áudio em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "a5d7c198-9c54-5f81-a4da-f1ed20fa49b2",
+      "id": "tribo-os--a5d7c1989c545f81a4daf1ed20fa49b2",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "audio/wav",
+        "audio/mpeg",
+        "audio/ogg"
+      ],
+      "repositorio": "tribo-os/tribo-soundcraft",
+      "commit": "95348efff9e1d3758640894b23472c6552d4f2dc",
+      "sha256": "fd16e567ea3b9ffb14f585c0b7f27d974b3b146c80498915f5d5f1ede8707b8c"
     }
   ]
 }
