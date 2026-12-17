@@ -1063,6 +1063,29 @@
       "repositorio": "tribo-os/tribo-loopcraft",
       "commit": "e82f099bd3bfd808521018542e7206481f6838e7",
       "sha256": "7318b8e76aa3b6dc74d2c27213bcaa8a991abdf17e2aeabcb56d8e81a80965c9"
+    },
+    {
+      "nome": "Tribo CADCraft",
+      "versao": "0.22.1",
+      "categoria": "Criação",
+      "descricao": "Desenho técnico CAD em WebAssembly (Canvas), integrado ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "53a7a4e2-2004-5ea8-8271-ac773016e3ba",
+      "id": "tribo-os--53a7a4e220045ea88271ac773016e3ba",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/vnd.dxf"
+      ],
+      "repositorio": "tribo-os/tribo-cadcraft",
+      "commit": "bdd127fdcbbd848c909c0b0461360ece13b8dcb3",
+      "sha256": "aaade691f13903184347f44ec522a4e2db68f5b52fc827ea48d37d32d0b56a39"
     }
   ]
 }
