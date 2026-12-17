@@ -674,6 +674,31 @@
       "repositorio": "tribo-os/tribo-gridcraft",
       "commit": "d4279e53640b0b4c4134ae9f8f2967ad2ad59956",
       "sha256": "c9185755eaf40577074bc62686df3b8d8d0f20f817735095e48bdf8e60d29d18"
+    },
+    {
+      "nome": "Tribo Spectacle",
+      "versao": "1.0.0",
+      "categoria": "Produtividade",
+      "descricao": "Capturador de screenshot e editor Canvas estilo KDE Spectacle (recorte, setas, texto, marcador, desfoque/blur e temporizador), integrado ao Workspace.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "831b7ca8-1329-5129-bd9a-6446aaa58e34",
+      "id": "tribo-os--831b7ca813295129bd9a6446aaa58e34",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/png",
+        "image/jpeg",
+        "image/webp"
+      ],
+      "repositorio": "tribo-os/tribo-spectacle",
+      "commit": "5326ffd9f0a82374e13c5ecbaa7082b6cb20ca9a",
+      "sha256": "bc4f584f406a3aef1c1721456eb5f1ef1801b621496bafec725da881c8daac27"
     }
   ]
 }
