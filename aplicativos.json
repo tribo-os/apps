@@ -904,6 +904,29 @@
       "repositorio": "tribo-os/tribo-calculadora",
       "commit": "c67cffb5e7013d19de702b82f29ea38d0e244d8b",
       "sha256": "c88023aabaa0124bbe8635e2cc4dd57d13608e43f759a43ba04471aa4b02f4a0"
+    },
+    {
+      "nome": "Tribo KeeWeb",
+      "versao": "1.18.7",
+      "categoria": "Produtividade",
+      "descricao": "Gerenciador e cofre de senhas offline compatível com KeePass (.kdbx), integrado ao Workspace do Saci.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "84849f9f-5354-590b-a37a-8c7637037e7d",
+      "id": "tribo-os--84849f9f5354590ba37a8c7637037e7d",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "application/x-keepass2"
+      ],
+      "repositorio": "tribo-os/tribo-keeweb",
+      "commit": "6fc7b4cbf97c7c8d2a23ee14c788b1b61ff55c34",
+      "sha256": "4545493a8fee815c4810e0f3757f8cee3894728800ef069f02df663bf8c6261a"
     }
   ]
 }
