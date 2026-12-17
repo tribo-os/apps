@@ -511,31 +511,6 @@
       "sha256": "0be92e90da624776be3eab9eae4594b3dc724da4b1049c2ad06373ee64c36a8e"
     },
     {
-      "nome": "Tribo LightCraft",
-      "versao": "0.23.0",
-      "categoria": "Criação",
-      "descricao": "Biblioteca fotográfica e revelação RAW em WebAssembly (Canvas), integrada ao Saci.",
-      "licenca": "MIT OR Apache-2.0",
-      "schema": 1,
-      "uuid": "cb74e8e7-57ce-5207-90c1-85c1113b1e4e",
-      "id": "tribo-os--cb74e8e757ce520790c185c1113b1e4e",
-      "icone": "icon.svg",
-      "entrada": "index.html",
-      "tipo": "web",
-      "modulo": null,
-      "servicos": [],
-      "dependencias": [],
-      "permissoes": [],
-      "mimeTypes": [
-        "image/jpeg",
-        "image/png",
-        "image/tiff"
-      ],
-      "repositorio": "tribo-os/tribo-lightcraft",
-      "commit": "2f73f3ceb28854b80ca7bd5e84f1bd4c6b291fb5",
-      "sha256": "91b54d01a816f66f1cb65e2c564f064968db38aab54b2d5c2f437cb750403e59"
-    },
-    {
       "nome": "Tribo DesignCraft",
       "versao": "0.22.0",
       "categoria": "Criação",
@@ -557,6 +532,31 @@
       "repositorio": "tribo-os/tribo-designcraft",
       "commit": "22c84073995773ab44a1a3d4ca0f6823a7628776",
       "sha256": "a290469a4d1cbd4b3a6b64e0c36fed9047c1d6980af284f9b1c4773e2a69abed"
+    },
+    {
+      "nome": "Tribo LightCraft",
+      "versao": "0.23.0",
+      "categoria": "Criação",
+      "descricao": "Biblioteca fotográfica e revelação RAW em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "cb74e8e7-57ce-5207-90c1-85c1113b1e4e",
+      "id": "tribo-os--cb74e8e757ce520790c185c1113b1e4e",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/jpeg",
+        "image/png",
+        "image/tiff"
+      ],
+      "repositorio": "tribo-os/tribo-lightcraft",
+      "commit": "f2429eca8d35ebbae9694bacebc570427b0c2cd0",
+      "sha256": "e06281625d853d9ab31ce963b7ec3427b86a1ac25c406c0294b8d811a94cfb93"
     }
   ]
 }
