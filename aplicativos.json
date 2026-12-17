@@ -1086,6 +1086,29 @@
       "repositorio": "tribo-os/tribo-cadcraft",
       "commit": "bdd127fdcbbd848c909c0b0461360ece13b8dcb3",
       "sha256": "aaade691f13903184347f44ec522a4e2db68f5b52fc827ea48d37d32d0b56a39"
+    },
+    {
+      "nome": "Tribo TextureCraft",
+      "versao": "0.7.4",
+      "categoria": "Criação",
+      "descricao": "Pintura de texturas 3D em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "db52b1fa-f0a4-5203-8a6e-79b01c083304",
+      "id": "tribo-os--db52b1faf0a452038a6e79b01c083304",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "image/png"
+      ],
+      "repositorio": "tribo-os/tribo-texturecraft",
+      "commit": "cb26921323c2883d687dc0cd91c27695744f7346",
+      "sha256": "a82ef033dacb46aaa908025b3624986913b612b31d5b937e473b86f2318bd672"
     }
   ]
 }
