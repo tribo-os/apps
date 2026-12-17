@@ -723,6 +723,29 @@
       "repositorio": "tribo-os/tribo-obs",
       "commit": "d8abc495e7f2323c6772ddb979168d5dbd8616dc",
       "sha256": "7eebed90518cd749dc73da2727667d05e067d03d4a1676927668da72e6345e4e"
+    },
+    {
+      "nome": "Tribo DeckCraft",
+      "versao": "0.20.0",
+      "categoria": "Produtividade",
+      "descricao": "Criação de apresentações e slides em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "1249349a-d65c-5049-bd61-b18a96171984",
+      "id": "tribo-os--1249349ad65c5049bd61b18a96171984",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+      ],
+      "repositorio": "tribo-os/tribo-deckcraft",
+      "commit": "7aec3a78c268c5b817111e961bd1745d502af840",
+      "sha256": "ff0985ae430648c518e4d0a189004db9e1a23ace75dc938a5f52c55eff89dda7"
     }
   ]
 }
