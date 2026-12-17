@@ -462,7 +462,7 @@
     },
     {
       "nome": "Tribo VectorCraft",
-      "versao": "0.25.3-2",
+      "versao": "0.25.3-3",
       "categoria": "Criação",
       "descricao": "Ilustração vetorial profissional em WebAssembly (Canvas), integrada ao Workspace e Pastas Remotas do Saci.",
       "licenca": "MIT OR Apache-2.0",
@@ -481,8 +481,8 @@
         "application/pdf"
       ],
       "repositorio": "tribo-os/tribo-vectorcraft",
-      "commit": "825b3adf843af174d7b7abeffa8873f3f69e2ffd",
-      "sha256": "117c42e9de93884d150095fae8a1a285ff0ce6ccccfc81d7d3af308d7a258cf6"
+      "commit": "02f914c520fb4620347d8253adc7dd4ee302cf5d",
+      "sha256": "8bb205931af783d06eaa9a4c082abb0a37ec10a5d9bf759a5e60c5629289a59c"
     }
   ]
 }
