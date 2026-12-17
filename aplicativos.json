@@ -885,29 +885,6 @@
       "sha256": "c88023aabaa0124bbe8635e2cc4dd57d13608e43f759a43ba04471aa4b02f4a0"
     },
     {
-      "nome": "Tribo KeeWeb",
-      "versao": "1.18.7",
-      "categoria": "Produtividade",
-      "descricao": "Gerenciador e cofre de senhas offline compatível com KeePass (.kdbx), integrado ao Workspace do Saci.",
-      "licenca": "MIT",
-      "schema": 1,
-      "uuid": "84849f9f-5354-590b-a37a-8c7637037e7d",
-      "id": "tribo-os--84849f9f5354590ba37a8c7637037e7d",
-      "icone": "icon.svg",
-      "entrada": "index.html",
-      "tipo": "web",
-      "modulo": null,
-      "servicos": [],
-      "dependencias": [],
-      "permissoes": [],
-      "mimeTypes": [
-        "application/x-keepass2"
-      ],
-      "repositorio": "tribo-os/tribo-keeweb",
-      "commit": "6fc7b4cbf97c7c8d2a23ee14c788b1b61ff55c34",
-      "sha256": "4545493a8fee815c4810e0f3757f8cee3894728800ef069f02df663bf8c6261a"
-    },
-    {
       "nome": "Tribo FreshRSS",
       "versao": "1.0.0",
       "categoria": "Internet",
@@ -1014,6 +991,29 @@
       "repositorio": "tribo-os/tribo-mindmap",
       "commit": "9fc9cb8196ad8cf37d1a2c5bb2bf4dc66a2c9849",
       "sha256": "86dc4e57a488660b4ad80092c43456a4108e5fe14c25905a93c84bd2cc24feac"
+    },
+    {
+      "nome": "Tribo KeeWeb",
+      "versao": "1.18.7-2",
+      "categoria": "Produtividade",
+      "descricao": "Gerenciador e cofre de senhas offline compatível com KeePass (.kdbx), integrado ao Workspace do Saci.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "84849f9f-5354-590b-a37a-8c7637037e7d",
+      "id": "tribo-os--84849f9f5354590ba37a8c7637037e7d",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "application/x-keepass2"
+      ],
+      "repositorio": "tribo-os/tribo-keeweb",
+      "commit": "12cc428df6c821307aa6df4d04bf78d1e3f7d205",
+      "sha256": "b5dc26d8ac886630c35adcb071d627255eb98dd697ddd0282963ef6048131146"
     }
   ]
 }
