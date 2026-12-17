@@ -969,6 +969,27 @@
       "repositorio": "tribo-os/tribo-dbgate",
       "commit": "7603c5e23a6c67518b966d3021934e5336176afd",
       "sha256": "0a33a9dff3706d3edcf3f08fa0043fc2a213e0d41801e74f21416fc29552cb67"
+    },
+    {
+      "nome": "Tribo Caixa de Ferramentas",
+      "versao": "2024.10.22",
+      "categoria": "Desenvolvimento",
+      "descricao": "Caixa de ferramentas offline com 80+ utilitários em Português: Base64, Hash, JWT, JSON/YAML, Regex, Cron, QR Code, UUID, Rede e Conversores (IT-Tools).",
+      "licenca": "GPL-3.0",
+      "schema": 1,
+      "uuid": "6572b57e-4de0-59a0-84e4-bd97010aa3c7",
+      "id": "tribo-os--6572b57e4de059a084e4bd97010aa3c7",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [],
+      "repositorio": "tribo-os/tribo-it-tools",
+      "commit": "3cc3778c5d35b22f1d3a2b0cc07cef74edf15a46",
+      "sha256": "dcb2e8edaba84d6d68ffdca32819fb3df7212ef42b4845d35af219dc6210398c"
     }
   ]
 }
