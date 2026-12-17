@@ -746,6 +746,30 @@
       "repositorio": "tribo-os/tribo-deckcraft",
       "commit": "7aec3a78c268c5b817111e961bd1745d502af840",
       "sha256": "ff0985ae430648c518e4d0a189004db9e1a23ace75dc938a5f52c55eff89dda7"
+    },
+    {
+      "nome": "Tribo Diff",
+      "versao": "1.0.0",
+      "categoria": "Desenvolvimento",
+      "descricao": "Comparador e mesclador visual 2/3 vias estilo KDiff3 moderno, integrado ao Workspace/Saci e ao diff/diff3 nativo.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "92f29b89-4814-5df9-8a75-64a31fb0f24f",
+      "id": "tribo-os--92f29b8948145df98a7564a31fb0f24f",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "text/plain",
+        "text/x-diff"
+      ],
+      "repositorio": "tribo-os/tribo-diff",
+      "commit": "55ff11f5cd74f27c24aa6db2607e894b585c4654",
+      "sha256": "2766c9920f9ea8b22ec948777d7bdcb495cae1c7f8cf5a89d2ba0b0ad4bf3d26"
     }
   ]
 }
