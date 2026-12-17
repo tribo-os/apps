@@ -860,6 +860,29 @@
       "repositorio": "tribo-os/tribo-apollon",
       "commit": "f68b53cce241a725ac2583cd0c780b7e125203d7",
       "sha256": "e58cc883806b508111dc4c8ee19035ccde6375516b5a89cced09c914add50720"
+    },
+    {
+      "nome": "Tribo PdfCraft",
+      "versao": "0.23.1",
+      "categoria": "Produtividade",
+      "descricao": "Leitura, organização e proteção de PDFs em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "7f717f1c-556f-5659-a660-cd5d7957a710",
+      "id": "tribo-os--7f717f1c556f5659a660cd5d7957a710",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "application/pdf"
+      ],
+      "repositorio": "tribo-os/tribo-pdfcraft",
+      "commit": "f1deecd1eece2740dc69e0f59fc95d4788626985",
+      "sha256": "b208808a268e6cd0917e2364f940093b2163492a51a88a6c4acd028ed9b4c612"
     }
   ]
 }
