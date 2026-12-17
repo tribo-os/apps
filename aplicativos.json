@@ -836,6 +836,30 @@
       "repositorio": "tribo-os/tribo-dbgate",
       "commit": "e1a6230a8507b1e58762ae271e74922b473d86fd",
       "sha256": "97dc4af51757255b5bd49a7dc566a8b1f9ba84b4bc4b831c7ef317405e49cb97"
+    },
+    {
+      "nome": "Tribo Apollon UML",
+      "versao": "1.0.0",
+      "categoria": "Desenvolvimento",
+      "descricao": "Editor UML open-source focado em diagramas de Classe, Objetos, Atividades, Casos de Uso, Comunicação e Componentes.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "a9137c65-c93c-5b04-9758-89df76aa3904",
+      "id": "tribo-os--a9137c65c93c5b04975889df76aa3904",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "application/json",
+        "image/svg+xml"
+      ],
+      "repositorio": "tribo-os/tribo-apollon",
+      "commit": "f68b53cce241a725ac2583cd0c780b7e125203d7",
+      "sha256": "e58cc883806b508111dc4c8ee19035ccde6375516b5a89cced09c914add50720"
     }
   ]
 }
