@@ -883,6 +883,27 @@
       "repositorio": "tribo-os/tribo-pdfcraft",
       "commit": "f1deecd1eece2740dc69e0f59fc95d4788626985",
       "sha256": "b208808a268e6cd0917e2364f940093b2163492a51a88a6c4acd028ed9b4c612"
+    },
+    {
+      "nome": "Tribo Calculadora Pro",
+      "versao": "1.0.0",
+      "categoria": "Produtividade",
+      "descricao": "Calculadora avançada no estilo do Tribo OS: Científica, Conversão Inteligente de Unidades (estilo Numbat), Programador (HEX/BIN/Bitwise) e Gráfica 2D.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "42d5ec6d-4b7e-57bc-b117-20e2b57f3703",
+      "id": "tribo-os--42d5ec6d4b7e57bcb11720e2b57f3703",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [],
+      "repositorio": "tribo-os/tribo-calculadora",
+      "commit": "c67cffb5e7013d19de702b82f29ea38d0e244d8b",
+      "sha256": "c88023aabaa0124bbe8635e2cc4dd57d13608e43f759a43ba04471aa4b02f4a0"
     }
   ]
 }
