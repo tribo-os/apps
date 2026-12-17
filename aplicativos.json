@@ -990,6 +990,30 @@
       "repositorio": "tribo-os/tribo-it-tools",
       "commit": "3cc3778c5d35b22f1d3a2b0cc07cef74edf15a46",
       "sha256": "dcb2e8edaba84d6d68ffdca32819fb3df7212ef42b4845d35af219dc6210398c"
+    },
+    {
+      "nome": "Tribo Mapas Mentais",
+      "versao": "0.14.0",
+      "categoria": "Produtividade",
+      "descricao": "Editor completo de mapas mentais em Português (BR) baseado no Simple Mind Map, com exportação para PNG, SVG, PDF, Markdown e XMind.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "9245b2b9-9b35-5ce5-8e66-5b15353e80c5",
+      "id": "tribo-os--9245b2b99b355ce58e665b15353e80c5",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "application/json",
+        "text/markdown"
+      ],
+      "repositorio": "tribo-os/tribo-mindmap",
+      "commit": "9fc9cb8196ad8cf37d1a2c5bb2bf4dc66a2c9849",
+      "sha256": "86dc4e57a488660b4ad80092c43456a4108e5fe14c25905a93c84bd2cc24feac"
     }
   ]
 }
