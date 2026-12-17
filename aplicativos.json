@@ -699,6 +699,30 @@
       "repositorio": "tribo-os/tribo-spectacle",
       "commit": "5326ffd9f0a82374e13c5ecbaa7082b6cb20ca9a",
       "sha256": "bc4f584f406a3aef1c1721456eb5f1ef1801b621496bafec725da881c8daac27"
+    },
+    {
+      "nome": "Tribo OBS Studio",
+      "versao": "1.0.0",
+      "categoria": "Mídia",
+      "descricao": "Painel web para OBS Studio (WebSocket v5) com modo Vertical 9:16 para TikTok Live, YouTube, Twitch, RTMP, mixer, cenas e gravador web integrado.",
+      "licenca": "MIT",
+      "schema": 1,
+      "uuid": "aefa4894-b342-5033-8d61-5ea0cf9807d5",
+      "id": "tribo-os--aefa4894b34250338d615ea0cf9807d5",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "video/webm",
+        "video/mp4"
+      ],
+      "repositorio": "tribo-os/tribo-obs",
+      "commit": "d8abc495e7f2323c6772ddb979168d5dbd8616dc",
+      "sha256": "7eebed90518cd749dc73da2727667d05e067d03d4a1676927668da72e6345e4e"
     }
   ]
 }
