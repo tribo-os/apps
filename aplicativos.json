@@ -534,6 +534,29 @@
       "repositorio": "tribo-os/tribo-lightcraft",
       "commit": "2f73f3ceb28854b80ca7bd5e84f1bd4c6b291fb5",
       "sha256": "91b54d01a816f66f1cb65e2c564f064968db38aab54b2d5c2f437cb750403e59"
+    },
+    {
+      "nome": "Tribo DesignCraft",
+      "versao": "0.22.0",
+      "categoria": "Criação",
+      "descricao": "Diagramação de páginas e editoração profissional em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "c54bbc25-0f50-5479-86c4-824f20989dde",
+      "id": "tribo-os--c54bbc250f50547986c4824f20989dde",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "application/pdf"
+      ],
+      "repositorio": "tribo-os/tribo-designcraft",
+      "commit": "22c84073995773ab44a1a3d4ca0f6823a7628776",
+      "sha256": "a290469a4d1cbd4b3a6b64e0c36fed9047c1d6980af284f9b1c4773e2a69abed"
     }
   ]
 }
