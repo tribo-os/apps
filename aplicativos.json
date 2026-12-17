@@ -927,6 +927,27 @@
       "repositorio": "tribo-os/tribo-keeweb",
       "commit": "6fc7b4cbf97c7c8d2a23ee14c788b1b61ff55c34",
       "sha256": "4545493a8fee815c4810e0f3757f8cee3894728800ef069f02df663bf8c6261a"
+    },
+    {
+      "nome": "Tribo FreshRSS",
+      "versao": "1.0.0",
+      "categoria": "Internet",
+      "descricao": "Leitor web de RSS, Atom e Newsletters baseado no FreshRSS.",
+      "licenca": "AGPL-3.0",
+      "schema": 1,
+      "uuid": "1f6f5ede-3a48-5473-8a00-af7d404aa934",
+      "id": "tribo-os--1f6f5ede3a4854738a00af7d404aa934",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [],
+      "repositorio": "tribo-os/tribo-freshrss",
+      "commit": "13b8cb9c7e4b6d8f5f1e6c58bd22365f7b4edda6",
+      "sha256": "7644f737ab82b887f57292708df1744f27c4d6768af887c745c1dab22bc9c7ef"
     }
   ]
 }
