@@ -1039,6 +1039,30 @@
       "repositorio": "tribo-os/tribo-soundcraft",
       "commit": "95348efff9e1d3758640894b23472c6552d4f2dc",
       "sha256": "fd16e567ea3b9ffb14f585c0b7f27d974b3b146c80498915f5d5f1ede8707b8c"
+    },
+    {
+      "nome": "Tribo LoopCraft",
+      "versao": "0.1.1",
+      "categoria": "Mídia",
+      "descricao": "Criação de batidas, padrões e músicas em WebAssembly (Canvas), integrada ao Saci.",
+      "licenca": "MIT OR Apache-2.0",
+      "schema": 1,
+      "uuid": "30222b9d-1b46-52c8-8383-d0754f3a03c4",
+      "id": "tribo-os--30222b9d1b4652c88383d0754f3a03c4",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "mimeTypes": [
+        "audio/wav",
+        "audio/midi"
+      ],
+      "repositorio": "tribo-os/tribo-loopcraft",
+      "commit": "e82f099bd3bfd808521018542e7206481f6838e7",
+      "sha256": "7318b8e76aa3b6dc74d2c27213bcaa8a991abdf17e2aeabcb56d8e81a80965c9"
     }
   ]
 }
