@@ -66,7 +66,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.3.3",
+      "versao": "0.3.4",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -80,9 +80,9 @@
         "accounts.manage"
       ],
       "tipo": "web",
-      "sha256": "42776f16631e42003b30d775accb031edf77146c06f8065576ac79bf02ecd702",
+      "sha256": "adc4cc4586860363888da7741552f0323a61add8e58b608718ba5ac4a7b1b78e",
       "repositorio": "tribo-os/configuracoes",
-      "commit": "29cd6c29be6f16ddd900d6666a5869555f506a77"
+      "commit": "81ee91d38f43268e0a918dce4bb3015875180f01"
     },
     {
       "schema": 1,
@@ -179,7 +179,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.25",
+      "versao": "0.1.26",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -195,9 +195,9 @@
         "workspace.write"
       ],
       "tipo": "web",
-      "sha256": "91da571390a2f631b0ea99d5d857dbf034949d965d8f7d33ce60c45fdbe7c130",
+      "sha256": "224e264c81a46059b8235a392ad9320e7a2348c846489b7ba0bdea64673f18d7",
       "repositorio": "tribo-os/saci",
-      "commit": "df26177877179d3db0808bf80e39740abb9ded85"
+      "commit": "9d704386920ce5f7680ad1483cc42831b1da5c0c"
     },
     {
       "schema": 1,
@@ -271,27 +271,6 @@
       "sha256": "64909ba608062dd057418c8109e5e743faabcf99ebd489c4f92bfd347a9dc91a",
       "repositorio": "tribo-os/terminal",
       "commit": "b7b11a2a6fd59e82624614a8eb8e0daf74ab2cbf"
-    },
-    {
-      "schema": 1,
-      "uuid": "0994a33d-7694-4621-9139-ab86a46902b2",
-      "id": "tribo-os--0994a33d769446219139ab86a46902b2",
-      "nome": "Tupã",
-      "versao": "0.1.0",
-      "categoria": "Internet",
-      "descricao": "aplicativo de correio do Tribo OS. Prévia experimental com recursos de demonstração.",
-      "licenca": "BSD-2-Clause",
-      "entrada": "index.html",
-      "modulo": null,
-      "servicos": [
-        "mail.client"
-      ],
-      "dependencias": [],
-      "permissoes": [],
-      "tipo": "web",
-      "sha256": "53a8a31f45ce158fa6f9ecf4085cb47a934347d695eab370dfd6eb665147d4a7",
-      "repositorio": "tribo-os/tupa",
-      "commit": "6c1b17e2d0ce3d22d3c8c798f47aba254396db93"
     },
     {
       "schema": 1,
@@ -414,26 +393,6 @@
       "commit": "e35bc2f8aad11d8524284331bbe7e5a2bc36e445",
       "sha256": "af4c33078887005c64af291418cca03d52b7ac20eff09c40c2c85fa08b6f4452",
       "icone": "icon.svg"
-    },
-    {
-      "repositorio": "tribo-os/pausa",
-      "schema": 1,
-      "uuid": "41abbdce-7d3d-4199-8fb2-0832fb757ef0",
-      "id": "tribo-os--41abbdce7d3d41998fb20832fb757ef0",
-      "nome": "Pausa",
-      "versao": "0.1.0",
-      "categoria": "Sistema",
-      "descricao": "Cidade das marés · paisagem animada offline para os intervalos de trabalho. Configure em Energia.",
-      "licenca": "BSD-2-Clause",
-      "icone": "icon.svg",
-      "entrada": "index.html",
-      "modulo": null,
-      "servicos": [],
-      "dependencias": [],
-      "permissoes": [],
-      "tipo": "web",
-      "commit": "8fbc91ddfb0ae82e7d2e0c33f5e3a5e2caa3a0e6",
-      "sha256": "811399220f7da78aeaa7c00a5c09d9c73bb0608002047f2fd7504b41037b3dc2"
     },
     {
       "nome": "Tribo Inkscape",
@@ -907,7 +866,7 @@
     },
     {
       "nome": "Tribo Mail (SnappyMail)",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "categoria": "Internet",
       "descricao": "Cliente web corporativo estilo Outlook/Gmail para e-mails IMAP/SMTP baseado no SnappyMail.",
       "licenca": "AGPL-3.0",
@@ -923,12 +882,12 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-snappymail",
-      "commit": "d99f3e6114b68f076a94577c0b61658c7415fa71",
-      "sha256": "79c37866e4bc0e875a976f6eb26da9a4cbefdcdb7a2eea91f3fa74e1e2df4082"
+      "commit": "270a5d77002ab0550762b793a965cdbe04091013",
+      "sha256": "b433d4f518ab23e6ee8c780d9a7fc02bf98a992cf9a53771e38bc9b507bbcab6"
     },
     {
       "nome": "Tribo DB (DbGate)",
-      "versao": "1.0.1",
+      "versao": "1.0.2",
       "categoria": "Desenvolvimento",
       "descricao": "Alternativa web ao DBeaver baseada em DbGate (PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, Redis) na porta reservada 17966.",
       "licenca": "MIT",
@@ -944,8 +903,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-dbgate",
-      "commit": "7603c5e23a6c67518b966d3021934e5336176afd",
-      "sha256": "0a33a9dff3706d3edcf3f08fa0043fc2a213e0d41801e74f21416fc29552cb67"
+      "commit": "b5e6ba7d2eb352056648fb1d254f1b17124b3c83",
+      "sha256": "a00698f987bbcf40dcdada7dd8a1186b18848dbb3a6bf0bb08285b9435f1b060"
     },
     {
       "nome": "Tribo Caixa de Ferramentas",
