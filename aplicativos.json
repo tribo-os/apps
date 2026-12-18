@@ -3,7 +3,7 @@
   "apps": [
     {
       "nome": "Tribo Desktop",
-      "versao": "1.0.4",
+      "versao": "1.0.5",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -19,8 +19,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "e8a6e8071e9e1a0734744e4e1280de0ad2d68ea8",
-      "sha256": "01ea6478ff3f6b1a8943c68c2e8064da7cfc657a2a895934a4d6dceabe59852d"
+      "commit": "d3f3247cb3b4f049293d7daa0d6faf3b36320c2a",
+      "sha256": "b0f0f8d0548094ab6bda8bb1750a152cbed123a0d6ed9125119ca000b4a94549"
     },
     {
       "schema": 1,
