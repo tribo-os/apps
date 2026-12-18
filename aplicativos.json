@@ -866,7 +866,7 @@
     },
     {
       "nome": "Tribo Mail",
-      "versao": "2.1.1",
+      "versao": "2.2.0",
       "categoria": "Internet",
       "descricao": "Cliente de e-mail nativo do Tribo OS (base TupãMail) com contas IMAP/SMTP e armazenamento local SQLite (sem PHP).",
       "licenca": "BSD-2-Clause",
@@ -882,8 +882,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-snappymail",
-      "commit": "888cb0fda0f259d509d07c2d2abd42bd4b1554b9",
-      "sha256": "cd25c4723087f0bcfde2ca39e98104d549a2986bd69458b7f1eb50bd93834aba"
+      "commit": "2f47bbdfd261ff7b30700e45c514c81e6c71e57b",
+      "sha256": "22c20a5a3847b37b0a05c601437960c2659b0b9a614cd4aa3d4f0eb2c8736ccd"
     },
     {
       "nome": "Tribo DB (DbGate)",
