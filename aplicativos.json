@@ -756,7 +756,7 @@
     },
     {
       "nome": "Tribo Podman",
-      "versao": "1.0.2",
+      "versao": "1.0.3",
       "categoria": "Desenvolvimento",
       "descricao": "Interface web estilo Docker Desktop para Podman (containers sem daemon): gerencie Containers, Pods, Imagens, Volumes e Logs no navegador.",
       "licenca": "MIT",
@@ -772,8 +772,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-podman",
-      "commit": "a42143a712292f5cb47050a00caff75c442f1a53",
-      "sha256": "fc55c420a818443a755a979603dc08cbb87339da552c6a9261b9db9506e9ec7d"
+      "commit": "cc714954f084f1dedf0471fde9a093802cba2b9d",
+      "sha256": "0a4b679859dc31e04d53b6dc39718e61667fe3e8341b8e497bce4be1529908aa"
     },
     {
       "nome": "Tribo Apollon UML",
@@ -866,7 +866,7 @@
     },
     {
       "nome": "Tribo Mail (SnappyMail)",
-      "versao": "1.0.2",
+      "versao": "1.0.3",
       "categoria": "Internet",
       "descricao": "Cliente web corporativo estilo Outlook/Gmail para e-mails IMAP/SMTP baseado no SnappyMail.",
       "licenca": "AGPL-3.0",
@@ -882,12 +882,12 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-snappymail",
-      "commit": "ebb3bd4f9589a476d13d5f3aa11051e52005be9b",
-      "sha256": "fe0045a60988cc2bdf8e8a7bf34c7092f1396c80d08b7f0a3f946c9cc86ebbea"
+      "commit": "a5c853fbbdfad6553f7ac5fdcf4cf9fa733110e9",
+      "sha256": "8c736e6f9d5ff1b05de9491ca153ef376cb77d518c4b42129d27b9904c6ffde5"
     },
     {
       "nome": "Tribo DB (DbGate)",
-      "versao": "1.0.3",
+      "versao": "1.0.4",
       "categoria": "Desenvolvimento",
       "descricao": "Alternativa web ao DBeaver baseada em DbGate (PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, Redis) na porta reservada 17966.",
       "licenca": "MIT",
@@ -903,8 +903,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-dbgate",
-      "commit": "8aaedf616c23c45c5ec4340d4bf971ade8be907c",
-      "sha256": "cbb8919da3bdb440090e34d908d997f8552d87fd8d9cc4e168f7f979d7e624a6"
+      "commit": "17c674584fc835c50a65e8b9f4937e594aea17d1",
+      "sha256": "697d08d91ee74de6ad580075ed63429c19f45c73c0258e0ba5c943b2087d8a6a"
     },
     {
       "nome": "Tribo Caixa de Ferramentas",
