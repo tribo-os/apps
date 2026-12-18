@@ -3,7 +3,7 @@
   "apps": [
     {
       "nome": "Tribo Desktop",
-      "versao": "1.0.9",
+      "versao": "1.0.10",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -19,8 +19,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "f7532ee00b1c5bb1c5c9bc69e324ef2da2ae1364",
-      "sha256": "315f33d3fa5b3222fe93e3e15e172265c1ac5c9add7f390257b81c36ca8171db"
+      "commit": "ade47380895791854fb669e3ac95ca449b773c6c",
+      "sha256": "f08df46e960a6287533d72230051fd2c2d2861cd4001ad7c14b87c9c52516ddf"
     },
     {
       "schema": 1,
@@ -200,7 +200,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.27",
+      "versao": "0.1.28",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -216,9 +216,9 @@
         "workspace.write"
       ],
       "tipo": "web",
-      "sha256": "9487a46ab86d94ae434eefdf84e6c8a276039059bcc0618d762fd11fd900178c",
+      "sha256": "51358f37bd3b10752acebb4565ac7d0eb2a48587b841fa045a86984d440218e0",
       "repositorio": "tribo-os/saci",
-      "commit": "aa69929bea7fb149078bebfd12e649d5a501d4f2"
+      "commit": "458c90a5cbeccf4256135dd1a964c3f580a0ea43"
     },
     {
       "schema": 1,
@@ -950,7 +950,7 @@
     },
     {
       "nome": "Tribo Mapas Mentais",
-      "versao": "0.14.0",
+      "versao": "0.14.1",
       "categoria": "Produtividade",
       "descricao": "Editor completo de mapas mentais em Português (BR) baseado no Simple Mind Map, com exportação para PNG, SVG, PDF, Markdown e XMind.",
       "licenca": "MIT",
@@ -969,8 +969,8 @@
         "text/markdown"
       ],
       "repositorio": "tribo-os/tribo-mindmap",
-      "commit": "9fc9cb8196ad8cf37d1a2c5bb2bf4dc66a2c9849",
-      "sha256": "86dc4e57a488660b4ad80092c43456a4108e5fe14c25905a93c84bd2cc24feac"
+      "commit": "54736755c89072e50023f7544c0f5840272bbf27",
+      "sha256": "60836232d198495eb3c4791db374880815e50cdfeaa73f89cdab5ce939edd4ba"
     },
     {
       "nome": "Tribo KeeWeb",
