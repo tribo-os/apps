@@ -866,7 +866,7 @@
     },
     {
       "nome": "Tribo Mail (SnappyMail)",
-      "versao": "1.0.5",
+      "versao": "1.0.6",
       "categoria": "Internet",
       "descricao": "Cliente web corporativo estilo Outlook/Gmail para e-mails IMAP/SMTP baseado no SnappyMail.",
       "licenca": "AGPL-3.0",
@@ -882,8 +882,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-snappymail",
-      "commit": "dca45ece8ac74eb8344e8764ac0634196b2fd3f5",
-      "sha256": "15304f75415339da22d29195ed2cb8a3f5bc20e4c7dc9788e60c598ff86f2599"
+      "commit": "7d02e78783e210a3ff2c3ace72811696662d60a8",
+      "sha256": "6e8d4070c01e23297fbaf461ea9081bf2a06b804216aded9271521364b4c304d"
     },
     {
       "nome": "Tribo DB (DbGate)",
