@@ -3,7 +3,7 @@
   "apps": [
     {
       "nome": "Tribo Desktop",
-      "versao": "1.0.7",
+      "versao": "1.0.8",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -19,8 +19,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "b64d7fb5cd4feedbb1fc717cbf65f44b2935f7b9",
-      "sha256": "9c4955aab19094953f025906f8f7eab53c12cf203cfc446a0dcebcebd1892199"
+      "commit": "751ccf021386020d7ae97d7a8a9ff6d451e9de9b",
+      "sha256": "cd398a7493aaa38ca877ddd3b6cf3ad4b194e3311eef8457391222e568a749cd"
     },
     {
       "schema": 1,
@@ -200,7 +200,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.26",
+      "versao": "0.1.27",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -216,9 +216,9 @@
         "workspace.write"
       ],
       "tipo": "web",
-      "sha256": "224e264c81a46059b8235a392ad9320e7a2348c846489b7ba0bdea64673f18d7",
+      "sha256": "9487a46ab86d94ae434eefdf84e6c8a276039059bcc0618d762fd11fd900178c",
       "repositorio": "tribo-os/saci",
-      "commit": "9d704386920ce5f7680ad1483cc42831b1da5c0c"
+      "commit": "aa69929bea7fb149078bebfd12e649d5a501d4f2"
     },
     {
       "schema": 1,
