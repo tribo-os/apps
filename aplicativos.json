@@ -756,7 +756,7 @@
     },
     {
       "nome": "Tribo Podman",
-      "versao": "1.0.5",
+      "versao": "1.0.6",
       "categoria": "Desenvolvimento",
       "descricao": "Interface web estilo Docker Desktop para Podman (containers sem daemon): gerencie Containers, Pods, Imagens, Volumes e Logs no navegador.",
       "licenca": "MIT",
@@ -772,8 +772,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-podman",
-      "commit": "7a0cce6dff51519b7be597beab8a9f833525e314",
-      "sha256": "f0fda5132b4cfe77c47e11fd4994d725c8ee7489d7d7a01b554ee2381643e3f7"
+      "commit": "ffb27c626681d0a47f7ca1209545d9a4118874e2",
+      "sha256": "bfac2e1d0f5d68a7a9050580bbcf210a44b6a080b0c946de5cbdc8bbf109554b"
     },
     {
       "nome": "Tribo Apollon UML",
