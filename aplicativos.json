@@ -772,8 +772,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-podman",
-      "commit": "1b6d8d32d057220c530e2b960010d044422bac48",
-      "sha256": "e93b20a1de945cd9a5d6d4a76c98306da32e217aa4ec8259cdc7cca06b7af468"
+      "commit": "596743a2ebadf8d147552d0c0aff94cfe97f5288",
+      "sha256": "c8ac345d0919bb11986e95643f6cf7474c3113470df02090dd57effde4b1bd41"
     },
     {
       "nome": "Tribo Apollon UML",
@@ -903,8 +903,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-dbgate",
-      "commit": "3128fde4d33043dbbeeec73b5c60accf858e5d2a",
-      "sha256": "2753cd5dd6cba4783d15f9ec1480af4bb499da0b42d87f9d77657c2d44c97999"
+      "commit": "bf85440e9fb2014c0a05636e7d4d6de0b4f74cda",
+      "sha256": "6780e91247c74af607046bf81fe29faca13ba74cb72386bac41f7d5251a0863e"
     },
     {
       "nome": "Tribo Caixa de Ferramentas",
