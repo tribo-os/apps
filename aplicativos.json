@@ -177,7 +177,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.10",
+      "versao": "0.1.11",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -191,9 +191,9 @@
         "packages.manage"
       ],
       "tipo": "sistema",
-      "sha256": "2248fe89b0cfd4c28f7cf8b5f54b7146dc2fc2d40cd7ff837f978b24867d36a2",
+      "sha256": "1a16a169094dc6f7a0368b9821fe987948e0ca001de5b936bb8d25760ae993ae",
       "repositorio": "tribo-os/loja",
-      "commit": "8fe4c4fad172b385f791050d37b0b02a2a46453c"
+      "commit": "732f97758071eec46d78d9ae32daef381a8d2b39"
     },
     {
       "schema": 1,
@@ -1133,6 +1133,26 @@
       "repositorio": "tribo-os/tribo-craft-anything",
       "commit": "335da08347b59b3b78f2b4f53c42c9bf5b5977c2",
       "sha256": "148d84f42a25988832409726ca6d92afa282c6ac707e829f27dee8801594ee57"
+    },
+    {
+      "schema": 1,
+      "uuid": "49ac9598-b37e-4907-8cd6-efa29666c223",
+      "id": "tribo-os--49ac9598b37e49078cd6efa29666c223",
+      "nome": "Instalador NVIDIA",
+      "versao": "0.1.0",
+      "categoria": "Driver",
+      "descricao": "Ensaie as verificações, a instalação e a recuperação do driver NVIDIA no Tribo OS com cenários simulados, incluindo a GeForce RTX 3060.",
+      "licenca": "BSD-2-Clause",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [],
+      "permissoes": [],
+      "repositorio": "tribo-os/driver-nvidia",
+      "commit": "9f898151f4f3e8843f9a5e337cc9b4bb704c7620",
+      "sha256": "6832922e599dec5b80f7e60d9761995dc0c0616c92b9e6a79322f5c36a78cfd6"
     }
   ]
 }
