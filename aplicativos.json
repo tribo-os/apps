@@ -178,7 +178,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.13",
+      "versao": "0.1.14",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -193,9 +193,9 @@
       ],
       "tipo": "sistema",
       "protegido": true,
-      "sha256": "f851a8762d53c2e6e54ec98f9988eb01d0ef3be920f02d941c2e7c6e8e691a89",
+      "sha256": "fae37517b86f90fcca1c2fd3078c32c6ca84c9aa7f6136fb2b37ad6924b35146",
       "repositorio": "tribo-os/loja",
-      "commit": "06955c892b8f3d1b1714ca01840c6d640e7698ee"
+      "commit": "f6c740cdfff809ab30552234a82dfb654eb52149"
     },
     {
       "schema": 1,
@@ -1143,7 +1143,7 @@
       "uuid": "49ac9598-b37e-4907-8cd6-efa29666c223",
       "id": "tribo-os--49ac9598b37e49078cd6efa29666c223",
       "nome": "Instalador NVIDIA",
-      "versao": "0.3.0",
+      "versao": "0.3.1",
       "categoria": "Driver",
       "descricao": "Detecta placas NVIDIA e encaminha a instalação do driver FreeBSD pela Loja, com seleção de componentes e aceite da licença.",
       "licenca": "BSD-2-Clause",
@@ -1158,8 +1158,8 @@
         "network.read"
       ],
       "repositorio": "tribo-os/driver-nvidia",
-      "commit": "df9e3ae91ffb563961bf1ef70d834ad422245f21",
-      "sha256": "74f7b3948ab8ef50c125f67cac087ef15085e7e04dac8d7fbe089c4a0d098695"
+      "commit": "d76f1ded297b2cdb5cee35fff1179423b08e9b8d",
+      "sha256": "0f04230d8590d2ed5a00410b01c4e9240a9a105261563fffb06221e5d83e310a"
     }
   ]
 }
