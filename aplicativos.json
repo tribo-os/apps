@@ -2,14 +2,14 @@
   "versao": 1,
   "apps": [
     {
-      "nome": "Tribo Desktop",
-      "versao": "1.0.10",
-      "categoria": "Sistema",
-      "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
-      "licenca": "BSD-2-Clause",
       "schema": 1,
       "uuid": "7a3c9e12-b4f0-5d81-a2c6-e8f0914b3d22",
       "id": "tribo-os--7a3c9e12b4f05d81a2c6e8f0914b3d22",
+      "nome": "Tribo Desktop",
+      "versao": "1.0.11",
+      "categoria": "Sistema",
+      "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
+      "licenca": "BSD-2-Clause",
       "icone": "icon.svg",
       "entrada": "index.html",
       "tipo": "sistema",
@@ -18,9 +18,10 @@
       "dependencias": [],
       "permissoes": [],
       "mimeTypes": [],
+      "protegido": true,
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "ade47380895791854fb669e3ac95ca449b773c6c",
-      "sha256": "f08df46e960a6287533d72230051fd2c2d2861cd4001ad7c14b87c9c52516ddf"
+      "commit": "0625b75645f60322627bd45f7f1e6b18a129e28f",
+      "sha256": "fcee1dea316f912c6ef62f2c262bef2586b4a8b8882427976c6565e0ac57d378"
     },
     {
       "schema": 1,
@@ -103,7 +104,8 @@
       "tipo": "web",
       "sha256": "6dccbd4450eaeca333c8343c5a0328a7d2a3484402d4f2567586007b178993ec",
       "repositorio": "tribo-os/configuracoes",
-      "commit": "bdb1afe9bb3413d825536da53e44ed7e195e85bb"
+      "commit": "bdb1afe9bb3413d825536da53e44ed7e195e85bb",
+      "protegido": true
     },
     {
       "schema": 1,
@@ -178,7 +180,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.16",
+      "versao": "0.1.17",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -194,15 +196,15 @@
       "tipo": "sistema",
       "protegido": true,
       "repositorio": "tribo-os/loja",
-      "commit": "c5ee259bcf1c9fd839423c823402d8ff89ab2241",
-      "sha256": "bc7a801cb3d7346a7062e4c1e3fa54d23a326fe9c9cc69d789342441792da518"
+      "commit": "103f17dbd99b4ca7fdcbb70a7b2595341c15a969",
+      "sha256": "60ee6af3676e3fb223e546057805b8c2fe95ade5629af65b7342d87d65341c99"
     },
     {
       "schema": 1,
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.28",
+      "versao": "0.1.29",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -218,9 +220,9 @@
         "workspace.write"
       ],
       "tipo": "web",
-      "sha256": "51358f37bd3b10752acebb4565ac7d0eb2a48587b841fa045a86984d440218e0",
       "repositorio": "tribo-os/saci",
-      "commit": "458c90a5cbeccf4256135dd1a964c3f580a0ea43",
+      "commit": "00452717456c4d192f4cf83ceec90116de6cddf3",
+      "sha256": "a4b42b983c367e2ee600bdf0173e73a0ff856b1ce0279778a6e60f342bfa85c1",
       "protegido": true
     },
     {
