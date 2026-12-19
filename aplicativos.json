@@ -1166,7 +1166,7 @@
       "uuid": "01fc47e3-75f7-47a8-9cae-11431b05cc25",
       "id": "tribo-os--01fc47e375f747a89cae11431b05cc25",
       "nome": "NVIDIA SMI",
-      "versao": "0.1.2",
+      "versao": "0.1.3",
       "categoria": "Drivers",
       "descricao": "Acompanha o uso da GPU NVIDIA e os processos reportados pelo nvidia-smi no FreeBSD.",
       "licenca": "BSD-2-Clause",
@@ -1180,8 +1180,8 @@
         "hardware.read"
       ],
       "repositorio": "tribo-os/nvidia-smi",
-      "commit": "113be1dd1efcf035736cc137323897428c92915d",
-      "sha256": "d69bb8dc54db97811b77a2ddaa82894cb1d85437ddefcd72e3e2318d42ee6cc9"
+      "commit": "6a5d22b3e777ee2905ab66c5454f14566b9ac60c",
+      "sha256": "d9a3f441157eca6632eb940c62bbd095bc8df4801549c987977911b4321e1ecd"
     }
   ]
 }
