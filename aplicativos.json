@@ -128,7 +128,8 @@
       "tipo": "web",
       "sha256": "52b9d552e09d1980eb7ca2a9050bca6d97ea1e1da5748a96c3908cc5a11f3c24",
       "repositorio": "tribo-os/discos",
-      "commit": "623f82e1e728e201beca7d4621d99a06c507dfdf"
+      "commit": "623f82e1e728e201beca7d4621d99a06c507dfdf",
+      "protegido": true
     },
     {
       "schema": 1,
@@ -177,7 +178,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.11",
+      "versao": "0.1.12",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -191,9 +192,10 @@
         "packages.manage"
       ],
       "tipo": "sistema",
-      "sha256": "1a16a169094dc6f7a0368b9821fe987948e0ca001de5b936bb8d25760ae993ae",
+      "protegido": true,
+      "sha256": "10de391d7aaa8828fc07d245f4af46214cef5c37c08231c82d93b0027d058f37",
       "repositorio": "tribo-os/loja",
-      "commit": "732f97758071eec46d78d9ae32daef381a8d2b39"
+      "commit": "b79b6cc8ee2169378e05becba5559ed4c4f4e6f4"
     },
     {
       "schema": 1,
@@ -218,7 +220,8 @@
       "tipo": "web",
       "sha256": "51358f37bd3b10752acebb4565ac7d0eb2a48587b841fa045a86984d440218e0",
       "repositorio": "tribo-os/saci",
-      "commit": "458c90a5cbeccf4256135dd1a964c3f580a0ea43"
+      "commit": "458c90a5cbeccf4256135dd1a964c3f580a0ea43",
+      "protegido": true
     },
     {
       "schema": 1,
@@ -291,7 +294,8 @@
       "tipo": "sistema",
       "sha256": "e69343046531610c46c1841c257f9bdeb0344fc7cf90568dba395acc64a0f4c0",
       "repositorio": "tribo-os/terminal",
-      "commit": "aac507f61c3e399565fa504300da75962ab9f5e0"
+      "commit": "aac507f61c3e399565fa504300da75962ab9f5e0",
+      "protegido": true
     },
     {
       "schema": 1,
