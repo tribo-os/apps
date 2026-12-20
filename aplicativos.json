@@ -6,7 +6,7 @@
       "uuid": "7a3c9e12-b4f0-5d81-a2c6-e8f0914b3d22",
       "id": "tribo-os--7a3c9e12b4f05d81a2c6e8f0914b3d22",
       "nome": "Tribo Desktop",
-      "versao": "1.0.20",
+      "versao": "1.0.21",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -20,8 +20,8 @@
       "mimeTypes": [],
       "protegido": true,
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "c2c976b5d8abc055a6f1e0804f6b5638f6b1e20f",
-      "sha256": "003affec116d7df3be2bb0a3e44e263b52ccc817dd8673833a4fa71ae2aed67e"
+      "commit": "97abcce9b404d38a48d3b95332cea4317c665e40",
+      "sha256": "e48853904928f62a69f1396a7d843204e878fac800a21b6283d27d9588ab287f"
     },
     {
       "schema": 1,
@@ -204,7 +204,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.51",
+      "versao": "0.1.52",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -222,8 +222,8 @@
       "tipo": "web",
       "protegido": true,
       "repositorio": "tribo-os/saci",
-      "commit": "090236b9853a04ab40ae132f235d9a5f8e7fc666",
-      "sha256": "18b9d9fb750578425e2cb5053cabcc3dd05bbae9427a39d4657e463a1c3baafd"
+      "commit": "08602b629d8af840a2403ee8340a622a1c48e782",
+      "sha256": "6a5e7f3f3421751aca356177eea26ffb08d8c7df0135478cf9cb8a882889dfd5"
     },
     {
       "schema": 1,
@@ -688,7 +688,7 @@
     },
     {
       "nome": "Gravador do Tribo",
-      "versao": "1.2.1",
+      "versao": "1.3.0",
       "categoria": "Mídia",
       "descricao": "Grava janelas do desktop com cenas, áudio e câmera e salva em Vídeos do Saci.",
       "licenca": "MIT",
@@ -706,8 +706,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-obs",
-      "commit": "919a1c7c0a7ca99e6737bd35ce56fa8e5fa32dda",
-      "sha256": "cdae65a8cb63d6a09a3b3fec3cdab56f3b48c81f17cee6580678ad6c0b7e108f"
+      "commit": "8d21b7c7a857d0dea8c981303b253d6526dfa8ca",
+      "sha256": "af98794134443063a60885a430089e9d7cfa5efc389cbd820a0238c803c50261"
     },
     {
       "nome": "Tribo DeckCraft",
