@@ -252,6 +252,30 @@
     },
     {
       "schema": 1,
+      "uuid": "9199a91b-7db7-41e7-bc73-683a4de15911",
+      "id": "tribo-os--9199a91b7db741e7bc73683a4de15911",
+      "nome": "Guia do Desenvolvedor",
+      "versao": "1.0.0",
+      "categoria": "Desenvolvimento",
+      "descricao": "Aprenda a criar, testar, atualizar e publicar aplicativos web no Tribo OS.",
+      "licenca": "BSD-2-Clause",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "tipo": "web",
+      "modulo": null,
+      "servicos": [],
+      "dependencias": [
+        "workspace.files"
+      ],
+      "permissoes": [
+        "workspace.write"
+      ],
+      "repositorio": "tribo-os/guia-desenvolvedor",
+      "commit": "bb5c8403c776f39252eae90ee12c7ff12f976922",
+      "sha256": "77a6fad7976ad9235d4357ff278fcd7d314e1f213dae7b02a425a3f315eb9431"
+    },
+    {
+      "schema": 1,
       "uuid": "aed0a3d6-024a-4f99-afed-716f3a34a443",
       "id": "tribo-os--aed0a3d6024a4f99afed716f3a34a443",
       "nome": "Suporte",
