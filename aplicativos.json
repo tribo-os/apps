@@ -88,7 +88,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.3.5",
+      "versao": "0.3.6",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -102,10 +102,10 @@
         "accounts.manage"
       ],
       "tipo": "web",
-      "sha256": "6dccbd4450eaeca333c8343c5a0328a7d2a3484402d4f2567586007b178993ec",
+      "protegido": true,
       "repositorio": "tribo-os/configuracoes",
-      "commit": "bdb1afe9bb3413d825536da53e44ed7e195e85bb",
-      "protegido": true
+      "commit": "4688ab7ee4d179e5c4cf8476703685811bbc3ad2",
+      "sha256": "7a181c4511221da9c52641255ff5e70862cfa2e89bdf6983a442e45419525773"
     },
     {
       "schema": 1,
@@ -369,10 +369,11 @@
       "uuid": "745f5733-23af-47c3-b08c-627032592b34",
       "id": "tribo-os--745f573323af47c3b08c627032592b34",
       "nome": "Texto",
-      "versao": "0.5.1",
+      "versao": "0.5.2",
       "categoria": "Produtividade",
       "descricao": "Documentos com SilverBullet, etiquetas do Saci, notas vinculadas e grafos. Textos e CSV com Monaco.",
       "licenca": "BSD-2-Clause",
+      "icone": "icon.svg",
       "entrada": "index.html",
       "modulo": null,
       "servicos": [
@@ -391,10 +392,9 @@
         "text/markdown",
         "text/csv"
       ],
-      "sha256": "1ff4d955059e40dd8c1f32d3a39932f615d6c17df1560057440afd43df2567c8",
       "repositorio": "tribo-os/texto",
-      "commit": "72a9b50f02299c1fbcc25f6f77d89b57e1098dfc",
-      "icone": "icon.svg"
+      "commit": "cd8738a9c6b315b7f374966ba31640ba0bd947c0",
+      "sha256": "b8d29430922036eae94d6aef4ca7bf542f184cca0da174b0c6d00db50f60833a"
     },
     {
       "nome": "Code",
@@ -1208,6 +1208,35 @@
       "repositorio": "tribo-os/gopher",
       "commit": "acbc05b37f943ac57a7b48c4cab0c571f059b69b",
       "sha256": "3525a8c02a3459bfcc6fa4910a52e72c63c5159503ebacd12e6b192d9f99980c"
+    },
+    {
+      "schema": 1,
+      "uuid": "3bd718f5-e91b-4ce3-97db-725d33ae1f48",
+      "id": "tribo-os--3bd718f5e91b4ce397db725d33ae1f48",
+      "nome": "Leitor EPUB",
+      "versao": "0.1.0",
+      "categoria": "Produtividade",
+      "descricao": "Leitura de EPUB com sumário, posição salva, marcadores, categorias e hashtags.",
+      "licenca": "BSD-2-Clause",
+      "icone": "icon.svg",
+      "entrada": "index.html",
+      "modulo": null,
+      "servicos": [
+        "reading.epub"
+      ],
+      "dependencias": [
+        "workspace.files"
+      ],
+      "permissoes": [
+        "workspace.read"
+      ],
+      "tipo": "web",
+      "mimeTypes": [
+        "application/epub+zip"
+      ],
+      "repositorio": "tribo-os/leitor-epub",
+      "commit": "360c9f5f21a274b253c57d8d7b4be23791d10380",
+      "sha256": "e07f30612a3472763089691a996ed07d213862183553afe0f987ce2475b8a8bd"
     }
   ]
 }
