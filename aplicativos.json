@@ -6,7 +6,7 @@
       "uuid": "7a3c9e12-b4f0-5d81-a2c6-e8f0914b3d22",
       "id": "tribo-os--7a3c9e12b4f05d81a2c6e8f0914b3d22",
       "nome": "Tribo Desktop",
-      "versao": "1.0.24",
+      "versao": "1.0.25",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -20,8 +20,8 @@
       "mimeTypes": [],
       "protegido": true,
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "e30d992123efb9c1664a0223622a86f564d029d8",
-      "sha256": "562fec9edabe3af05a811745141a4136c262c0aa78b8ba72a30d415d4a2ae5df"
+      "commit": "8c892db0e0f94b1c937f717fdc812ac1f3ad6230",
+      "sha256": "94459a4debfb01ee688796edd86256d3921a53a45621574ca714f1d46331cf29"
     },
     {
       "schema": 1,
@@ -180,7 +180,7 @@
       "uuid": "1d896a78-47da-4ce6-a3f2-1f912ba36992",
       "id": "tribo-os--1d896a7847da4ce6a3f21f912ba36992",
       "nome": "Loja",
-      "versao": "0.1.18",
+      "versao": "0.1.19",
       "categoria": "Sistema",
       "descricao": "descoberta, instalação e atualização de aplicativos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -196,8 +196,8 @@
       "tipo": "sistema",
       "protegido": true,
       "repositorio": "tribo-os/loja",
-      "commit": "8aec07be8a523b168a20bb0db9a9cc56da964dcc",
-      "sha256": "d059dd0ca01437c0034486d5bc05d69b5030d93d5f7423a31800a1e9375ecc19"
+      "commit": "66de579a6747e05d2d833c97f93ab83d3616ca6f",
+      "sha256": "d0332d895432150a1335993194341ea1f06a90791540f5f663821823ad3e4137"
     },
     {
       "schema": 1,
