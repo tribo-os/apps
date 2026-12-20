@@ -6,7 +6,7 @@
       "uuid": "7a3c9e12-b4f0-5d81-a2c6-e8f0914b3d22",
       "id": "tribo-os--7a3c9e12b4f05d81a2c6e8f0914b3d22",
       "nome": "Tribo Desktop",
-      "versao": "1.0.25",
+      "versao": "1.0.26",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -20,8 +20,8 @@
       "mimeTypes": [],
       "protegido": true,
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "8c892db0e0f94b1c937f717fdc812ac1f3ad6230",
-      "sha256": "94459a4debfb01ee688796edd86256d3921a53a45621574ca714f1d46331cf29"
+      "commit": "071ba32da8c83435476388c608023c86c709e143",
+      "sha256": "94848e2ed397f4205469f3fcd39bf4506067619c65d14e29d5975aa3648c4efd"
     },
     {
       "schema": 1,
@@ -88,7 +88,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.3.10",
+      "versao": "0.3.11",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -104,8 +104,8 @@
       "tipo": "web",
       "protegido": true,
       "repositorio": "tribo-os/configuracoes",
-      "commit": "239f8301b06617cf4e984def1be7dbaef79c7039",
-      "sha256": "377c3ea147f036280c82a3547a5553549a9cff98d7b6ff632e9a08e49c236bfb"
+      "commit": "4901cedd2a21577768ceab9dbb4a7bee172f27d2",
+      "sha256": "16fd97078405039067180ea76de1c0c946383d9c0f44f14d715f83595e0dc21c"
     },
     {
       "schema": 1,
