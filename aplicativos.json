@@ -6,7 +6,7 @@
       "uuid": "7a3c9e12-b4f0-5d81-a2c6-e8f0914b3d22",
       "id": "tribo-os--7a3c9e12b4f05d81a2c6e8f0914b3d22",
       "nome": "Tribo Desktop",
-      "versao": "1.0.14",
+      "versao": "1.0.15",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -20,8 +20,8 @@
       "mimeTypes": [],
       "protegido": true,
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "a7e5cba75222205325f69f23e696b70d32b37fce",
-      "sha256": "4432588da847d1a70a89163267ba53e2f216730ec46ad5fcda9c201bd5f5dc18"
+      "commit": "613cc97915dfe99639df23b1a132c564d1de1565",
+      "sha256": "f3e507ef480175bb0d93ae28846a23091b2c2e42d2c7bd151e6892560519dea5"
     },
     {
       "schema": 1,
@@ -88,7 +88,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.3.9",
+      "versao": "0.3.10",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -104,8 +104,8 @@
       "tipo": "web",
       "protegido": true,
       "repositorio": "tribo-os/configuracoes",
-      "commit": "a76183f948e934b6c5340abb7d76d6d6500808bf",
-      "sha256": "c749f3eeb87b58849a04be62bd4c40721e686f8003e000bdd4d24fa36bed7d4d"
+      "commit": "239f8301b06617cf4e984def1be7dbaef79c7039",
+      "sha256": "377c3ea147f036280c82a3547a5553549a9cff98d7b6ff632e9a08e49c236bfb"
     },
     {
       "schema": 1,
@@ -204,7 +204,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.47",
+      "versao": "0.1.48",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -222,8 +222,8 @@
       "tipo": "web",
       "protegido": true,
       "repositorio": "tribo-os/saci",
-      "commit": "a212180aa1bf4584eeaa4420f76f8472cfb419e8",
-      "sha256": "b1afa9d332dc92123fd41fb5c9d204093ccd1d8e52b0185597b09ca17afc8550"
+      "commit": "a84126efdd36eae5da8f6dc1826e1340435e6632",
+      "sha256": "d8ac6a26b33277ebaf4abf7ac756910f1a2bfcd728b29ce355f96623a261fa83"
     },
     {
       "schema": 1,
