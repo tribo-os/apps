@@ -204,7 +204,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.46",
+      "versao": "0.1.47",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -222,8 +222,8 @@
       "tipo": "web",
       "protegido": true,
       "repositorio": "tribo-os/saci",
-      "commit": "2cb24ca56f26cc8bbb31e9b2d2cd04c498ed33bc",
-      "sha256": "9f342fe3ee4e33d9614836cc10d060d0d03e3e957d1db3bf2a46386df68ff4d0"
+      "commit": "a212180aa1bf4584eeaa4420f76f8472cfb419e8",
+      "sha256": "b1afa9d332dc92123fd41fb5c9d204093ccd1d8e52b0185597b09ca17afc8550"
     },
     {
       "schema": 1,
