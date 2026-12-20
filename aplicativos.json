@@ -6,7 +6,7 @@
       "uuid": "7a3c9e12-b4f0-5d81-a2c6-e8f0914b3d22",
       "id": "tribo-os--7a3c9e12b4f05d81a2c6e8f0914b3d22",
       "nome": "Tribo Desktop",
-      "versao": "1.0.11",
+      "versao": "1.0.12",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -20,8 +20,8 @@
       "mimeTypes": [],
       "protegido": true,
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "0625b75645f60322627bd45f7f1e6b18a129e28f",
-      "sha256": "fcee1dea316f912c6ef62f2c262bef2586b4a8b8882427976c6565e0ac57d378"
+      "commit": "f06de46e1583040dca79755eb3c1e848088d1571",
+      "sha256": "2d74b93c64e0fb07f6b13159d4d24881634cfdfd48aaa40a52e9870b10a1b22e"
     },
     {
       "schema": 1,
@@ -88,7 +88,7 @@
       "uuid": "8e6f7fc3-2da7-419b-9ee1-62a591b4b1b6",
       "id": "tribo-os--8e6f7fc32da7419b9ee162a591b4b1b6",
       "nome": "Configurações",
-      "versao": "0.3.8",
+      "versao": "0.3.9",
       "categoria": "Sistema",
       "descricao": "contas, sessões, energia e dispositivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -104,8 +104,8 @@
       "tipo": "web",
       "protegido": true,
       "repositorio": "tribo-os/configuracoes",
-      "commit": "f54c759d059cea8d48b49feba2d66e58fea502e3",
-      "sha256": "45bc6bcc3eba88222a1b3b2e1437f468e0c3110e104fa874e34f0acd297d1907"
+      "commit": "a76183f948e934b6c5340abb7d76d6d6500808bf",
+      "sha256": "c749f3eeb87b58849a04be62bd4c40721e686f8003e000bdd4d24fa36bed7d4d"
     },
     {
       "schema": 1,
@@ -204,7 +204,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.41",
+      "versao": "0.1.42",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -222,8 +222,8 @@
       "tipo": "web",
       "protegido": true,
       "repositorio": "tribo-os/saci",
-      "commit": "72a5a1585e7147fa4859b2498acb29f942a064bd",
-      "sha256": "1776d506dcf2f1aae814c97766f61d58b93fa44f5210edc1d49a363d190050a9"
+      "commit": "2d9b607e0eb4306eec17c4fb6b667d16103553a6",
+      "sha256": "70c667fe3650ef12f32c8d6c0035976da1fd67bd95f69fb586be0ea7bb272afd"
     },
     {
       "schema": 1,
@@ -1214,7 +1214,7 @@
       "uuid": "3bd718f5-e91b-4ce3-97db-725d33ae1f48",
       "id": "tribo-os--3bd718f5e91b4ce397db725d33ae1f48",
       "nome": "Leitor EPUB",
-      "versao": "0.1.1",
+      "versao": "0.1.2",
       "categoria": "Produtividade",
       "descricao": "Leitura de EPUB com sumário, posição salva, marcadores, categorias e hashtags.",
       "licenca": "BSD-2-Clause",
@@ -1235,8 +1235,8 @@
         "application/epub+zip"
       ],
       "repositorio": "tribo-os/leitor-epub",
-      "commit": "3555b0888cab4793d53c87e3faaece6f2cdd91cf",
-      "sha256": "90a8564db4e04ae0107843f479efff36e33cafc0347fbc972a170707763ffaee"
+      "commit": "6bfdb1fc705ae9090be5f9331cfa8027a07c0d7d",
+      "sha256": "64699b5acca1bf88dcf3c19ddb25f04f58a828eb26e7b9e742f0989755dffa01"
     }
   ]
 }
