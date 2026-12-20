@@ -6,7 +6,7 @@
       "uuid": "7a3c9e12-b4f0-5d81-a2c6-e8f0914b3d22",
       "id": "tribo-os--7a3c9e12b4f05d81a2c6e8f0914b3d22",
       "nome": "Tribo Desktop",
-      "versao": "1.0.23",
+      "versao": "1.0.24",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -20,8 +20,8 @@
       "mimeTypes": [],
       "protegido": true,
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "9209f3ad86a424cffa8f14a3494dbe8e9358969c",
-      "sha256": "75a8396e9d01c2caa9f4da6626278a1b818ad8365f61bf7de83b8e868823a80e"
+      "commit": "e30d992123efb9c1664a0223622a86f564d029d8",
+      "sha256": "562fec9edabe3af05a811745141a4136c262c0aa78b8ba72a30d415d4a2ae5df"
     },
     {
       "schema": 1,
@@ -688,7 +688,7 @@
     },
     {
       "nome": "Gravador do Tribo",
-      "versao": "1.3.2",
+      "versao": "1.3.3",
       "categoria": "Mídia",
       "descricao": "Grava janelas do desktop com cenas, áudio e câmera e salva em Vídeos do Saci.",
       "licenca": "MIT",
@@ -706,8 +706,8 @@
       "permissoes": [],
       "mimeTypes": [],
       "repositorio": "tribo-os/tribo-obs",
-      "commit": "ab5a5e45733f72a854b62e43cec5156e00e8347f",
-      "sha256": "3446bae13d6d870f02476972fa1357a2a32943b114f3eaf39a2ca8ecd4f1ba60"
+      "commit": "b60f09f11ec33aa5af9d2e7a798e8e11935075ff",
+      "sha256": "e8cbaee10bc980110fdf221b3a1e7b124731618541918708385eabf24580c24e"
     },
     {
       "nome": "Tribo DeckCraft",
