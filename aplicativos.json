@@ -1190,7 +1190,7 @@
       "uuid": "1674dbeb-5680-4857-a502-a896ef9aea18",
       "id": "tribo-os--1674dbeb56804857a502a896ef9aea18",
       "nome": "Gopher Studio",
-      "versao": "0.1.3",
+      "versao": "0.1.4",
       "categoria": "Internet",
       "descricao": "Leia Gopher com prévia Markdown e publique seu próprio servidor.",
       "licenca": "BSD-2-Clause",
@@ -1202,11 +1202,12 @@
       "dependencias": [],
       "permissoes": [
         "network.client",
-        "network.listen"
+        "network.listen",
+        "workspace.read"
       ],
       "repositorio": "tribo-os/gopher",
-      "commit": "0697dba9ee44cd2d788bb18def239492b854b36a",
-      "sha256": "bd8904895591eac1ecd5ca3251cf59c237d25c7dce479aee78b99633c2fbe713"
+      "commit": "b8053a47475b01fb87ac925a77fc37f9d9aa1049",
+      "sha256": "0b693ec3c9cf2776d74cc4aa75703bb600563ef2ab461fb735cf2347c434ce16"
     }
   ]
 }
