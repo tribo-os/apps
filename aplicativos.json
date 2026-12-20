@@ -204,7 +204,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.32",
+      "versao": "0.1.33",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -222,8 +222,8 @@
       "tipo": "web",
       "protegido": true,
       "repositorio": "tribo-os/saci",
-      "commit": "2666b4d2fae2660afbc7537ff2f350fb09e2b759",
-      "sha256": "d8b84db3a3ef52082dff36dfdd69814b8de0c2ddf5b5a043696a340fb0ffcd36"
+      "commit": "483f2a4f2f88bf55d881cee0db173652ef0a9de7",
+      "sha256": "3d3ec577925fb6918cc42775c5c759ec43fafc5c4199fcbff1d8343a615b3b3e"
     },
     {
       "schema": 1,
@@ -1190,7 +1190,7 @@
       "uuid": "1674dbeb-5680-4857-a502-a896ef9aea18",
       "id": "tribo-os--1674dbeb56804857a502a896ef9aea18",
       "nome": "Gopher Studio",
-      "versao": "0.1.4",
+      "versao": "0.1.5",
       "categoria": "Internet",
       "descricao": "Leia Gopher com prévia Markdown e publique seu próprio servidor.",
       "licenca": "BSD-2-Clause",
@@ -1206,8 +1206,8 @@
         "workspace.read"
       ],
       "repositorio": "tribo-os/gopher",
-      "commit": "b8053a47475b01fb87ac925a77fc37f9d9aa1049",
-      "sha256": "0b693ec3c9cf2776d74cc4aa75703bb600563ef2ab461fb735cf2347c434ce16"
+      "commit": "acbc05b37f943ac57a7b48c4cab0c571f059b69b",
+      "sha256": "3525a8c02a3459bfcc6fa4910a52e72c63c5159503ebacd12e6b192d9f99980c"
     }
   ]
 }
