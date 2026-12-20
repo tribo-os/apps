@@ -6,7 +6,7 @@
       "uuid": "7a3c9e12-b4f0-5d81-a2c6-e8f0914b3d22",
       "id": "tribo-os--7a3c9e12b4f05d81a2c6e8f0914b3d22",
       "nome": "Tribo Desktop",
-      "versao": "1.0.17",
+      "versao": "1.0.18",
       "categoria": "Sistema",
       "descricao": "Área de trabalho do Tribo OS (barra superior, leque Tesseract 4D, dock, janelas e HUD) atualizável pela Loja.",
       "licenca": "BSD-2-Clause",
@@ -20,8 +20,8 @@
       "mimeTypes": [],
       "protegido": true,
       "repositorio": "tribo-os/tribo-desktop",
-      "commit": "223b5d5c12fab4e426a3e163d0c2c3812388f117",
-      "sha256": "989cd6db4b261869283fe74556d368b55d7e83272c1a26fd650e6d46c00a1e8d"
+      "commit": "c1b16458671a5293ce456f0830f9e5b6b249f57d",
+      "sha256": "61dfc05ce7d885d702200ccc9ae2cd6b14d3a6c1e4bd6700b3c7ac826fe5a740"
     },
     {
       "schema": 1,
@@ -204,7 +204,7 @@
       "uuid": "8eba6dd7-f1bd-4881-8b8f-dc5072cee5aa",
       "id": "tribo-os--8eba6dd7f1bd48818b8fdc5072cee5aa",
       "nome": "Saci",
-      "versao": "0.1.48",
+      "versao": "0.1.49",
       "categoria": "Sistema",
       "descricao": "gerenciador de arquivos do Tribo OS.",
       "licenca": "BSD-2-Clause",
@@ -222,8 +222,8 @@
       "tipo": "web",
       "protegido": true,
       "repositorio": "tribo-os/saci",
-      "commit": "a84126efdd36eae5da8f6dc1826e1340435e6632",
-      "sha256": "d8ac6a26b33277ebaf4abf7ac756910f1a2bfcd728b29ce355f96623a261fa83"
+      "commit": "d61a45c6e77bed76843e3b88f1c7a30a0878f65e",
+      "sha256": "681668b72146fb62c969ad4839eeb7511fb3fd6e0717f50f2fd154c59c8db15c"
     },
     {
       "schema": 1,
@@ -687,10 +687,10 @@
       "sha256": "bc4f584f406a3aef1c1721456eb5f1ef1801b621496bafec725da881c8daac27"
     },
     {
-      "nome": "Tribo OBS Studio",
-      "versao": "1.0.0",
+      "nome": "Gravador do Tribo",
+      "versao": "1.1.0",
       "categoria": "Mídia",
-      "descricao": "Painel web para OBS Studio (WebSocket v5) com modo Vertical 9:16 para TikTok Live, YouTube, Twitch, RTMP, mixer, cenas e gravador web integrado.",
+      "descricao": "Grava janelas do desktop com cenas, áudio e câmera e salva em Vídeos do Saci.",
       "licenca": "MIT",
       "schema": 1,
       "uuid": "aefa4894-b342-5033-8d61-5ea0cf9807d5",
@@ -700,15 +700,14 @@
       "tipo": "web",
       "modulo": null,
       "servicos": [],
-      "dependencias": [],
-      "permissoes": [],
-      "mimeTypes": [
-        "video/webm",
-        "video/mp4"
+      "dependencias": [
+        "workspace.files"
       ],
+      "permissoes": [],
+      "mimeTypes": [],
       "repositorio": "tribo-os/tribo-obs",
-      "commit": "d8abc495e7f2323c6772ddb979168d5dbd8616dc",
-      "sha256": "7eebed90518cd749dc73da2727667d05e067d03d4a1676927668da72e6345e4e"
+      "commit": "680f38f26180b8914a5997772561a8207ce027ba",
+      "sha256": "2590cb459814c87852191fc0275d25090e8292e0cb4a8979b43e65bbf3417637"
     },
     {
       "nome": "Tribo DeckCraft",
